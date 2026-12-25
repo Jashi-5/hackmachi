@@ -1,0 +1,51 @@
+# Scans every day, saves the results and publishes the site
+name: Daily scan
+on:
+  schedule:
+    - cron: '17 0 * * *' # 5:47 am in India; GitHub may start it late
+  workflow_dispatch: # the "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency: daily # one run at a time
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # the newest copy, even if this run waited for another
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm test
+        if: github.event_name == 'push'
+      - name: Scan
+        id: scan
+        run: npm run -s scan
+        continue-on-error: true # one site being down must not stop the others
+      - name: Save the results
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data site/events.json
+          git diff --cached --quiet || git commit -m 'Daily scan'
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Report a site that could not be read
+        if: steps.scan.outcome == 'failure'
+        run: echo '::error::A site could not be read. See the Scan step.' && exit 1

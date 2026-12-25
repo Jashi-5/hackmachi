@@ -1,0 +1,59 @@
+{
+ "item": {
+  "id": 1825823,
+  "title": "HackNexus’27",
+  "type": "hackathons",
+  "region": "offline",
+  "seo_url": "https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
+  "isPaid": true,
+  "updated_at": "2026-12-21T17:16:50+05:30",
+  "registerCount": 269,
+  "details": "<p>KPR Institute of Engineering and Technology, Department of AI &amp; Data Science, in association with ACM Student Chapter, presents a National Level 24-Hour Hackathon.</p>\n<p><strong>Ideas &bull; Innovation &bull; Impact</strong></p>\n<ul>\n<li>Prize pool of ₹20+K.</li>\n<li>The best work gets an internship offer!</li>\n</ul>\n<p><strong>Event Details</strong></p>\n<ul>\n<li>Date: 5 &amp; 6 February 2027 (Friday &amp; Saturday)</li>\n<li>Venue: KPRIET, Coimbatore</li>\n<li>Team Size: Up to 4 members</li>\n</ul>\n<p><strong>Themes</strong></p>\n<ul>\n<li>AI &amp; ML</li>\n<li>Cybersecurity</li>\n<li>Industry 4.0 &amp; 5.0</li>\n<li>MedTech</li>\n<li>Robotics &amp; Automation</li>\n<li>Open Innovation</li>\n</ul>\n<p><strong>What to Expect</strong></p>\n<ul>\n<li>Mentorship from industry experts.</li>\n<li>Networking opportunities.</li>\n<li>Certificates for all participants.</li>\n</ul>\n<p><strong>Registration Details</strong></p>\n<ul>\n<li>Registration is now open!</li>\n<li>Registration Fee: ₹599 per person.</li>\n</ul>\n<p>#HackNexus27 #KPRIET #Hackathon #NationalLevelHackathon #AIandDS #ACMStudentChapter #Coimbatore #Innovation #24HourHackathon</p>",
+  "organisation": {
+   "name": "KPR Institution of Engineering and Technology"
+  },
+  "regnRequirements": {
+   "end_regn_dt": "2027-01-27T00:00:00+05:30",
+   "min_team_size": 2,
+   "max_team_size": 4
+  },
+  "address_with_country_logo": {
+   "city": "Coimbatore",
+   "state": "Tamil Nadu"
+  },
+  "prizes": [
+   {
+    "cash": 10000,
+    "currencyCode": "INR"
+   },
+   {
+    "cash": 7500,
+    "currencyCode": "INR"
+   },
+   {
+    "cash": 5000,
+    "currencyCode": "INR"
+   }
+  ],
+  "filters": [
+   {
+    "name": "Engineering Students",
+    "type": "eligible"
+   },
+   {
+    "name": "Undergraduate",
+    "type": "eligible"
+   }
+  ]
+ },
+ "detail": {
+  "payment_services": [
+   {
+    "required": 1,
+    "amount": 599,
+    "on_d2c": 0
+   }
+  ],
+  "rounds": []
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "item": {
+  "id": 1832179,
+  "title": "Kairos 2027",
+  "type": "hackathons",
+  "region": "offline",
+  "seo_url": "https://unstop.com/hackathons/kairos-2027-kairos-2027-sathyabama-institute-of-science-and-technology-chennai-tamil-nadu-1832179",
+  "isPaid": false,
+  "updated_at": "2026-12-22T11:35:14+05:30",
+  "registerCount": 2003,
+  "details": "<p><strong>About the Event:</strong></p>\n<p>Kairos 2027 is a national-level 48-hour hackathon organised by the AWS Student Builder Group at Sathyabama Institute of Science and Technology, Chennai.</p>\n<p>The event aims to bring together innovators, developers and technology enthusiasts to solve real-world challenges, collaborate and develop impactful solutions.</p>\n<p><strong>Eligibility:</strong></p>\n<ul>\n<li>The hackathon is intended for participants interested in technology, innovation and problem-solving.</li>\n<li>All participants must possess a valid physical college ID card.</li>\n<li>Participants must register through the official registration portal.</li>\n<li><strong>Dual Registration Protocol:</strong> Every team leader and team member must RSVP on the official.&nbsp;This ensures compliance with global AWS Student Builder Group community tracking standards.</li>\n<li>Team size must be between 3 and 5 members.</li>\n<li>Finalist capacity is limited to up to 75 teams.</li>\n</ul>\n<p><strong>Team Formation</strong></p>\n<ul>\n<li>Each team must consist of a minimum of 3 and a maximum of 5 members.</li>\n<li>Inter-college team participation: Subject to organiser confirmation.</li>\n<li>Inter-specialisation team participation: Subject to organiser confirmation.</li>\n<li>Each participant must be associated with only one team unless otherwise permitted by the organisers.</li>\n</ul>\n<p><strong>Competition Format</strong></p>\n<ul>\n<li><strong>Event Format:</strong> Offline Hackathon</li>\n<li><strong>Duration:</strong> 48 Hours</li>\n<li><strong>Event Dates:</strong> 22 January 2027 &ndash; 24 January 2027</li>\n<li><strong>Venue:</strong> Sathyabama Indoor Auditorium, Chennai, Tamil Nadu, India</li>\n<li><strong>Registration Deadline:</strong> 5 January 2027</li>\n<li><strong>Registration Fee: ₹ 400</strong></li>\n<li><strong>Finalist Capacity:</strong> Up to 75 teams</li>\n</ul>\n<p>Detailed round structure, problem statements, submission requirements and round durations will be communicated by the organisers.</p>\n<p><strong>Competition Rules</strong></p>\n<ol start=\"1\">\n<li>All teams must complete registration through the official registration portal.</li>\n<li>Teams must follow the prescribed team-size limit of 3&ndash;5 members.</li>\n<li>Participants must provide accurate information during registration.</li>\n<li>All participants must possess a valid physical college ID card.</li>\n<li>Every team leader and member must complete the mandatory Meetup RSVP.</li>\n<li>Teams must comply with the official hackathon guidelines and instructions issued by the organising committee.</li>\n<li>Participants must maintain professional conduct throughout the event.</li>\n<li>All project submissions must follow the official submission instructions and deadlines.</li>\n<li>Participants must respect intellectual property rights and avoid plagiarism.</li>\n<li>Teams must comply with the venue and event safety regulations.</li>\n<li>The organising committee's decisions regarding competition administration will be followed.</li>\n</ol>\n<p>Additional rules regarding pre-built projects, external assistance, APIs, tools, code reuse and intellectual property will be communicated on the official event website.</p>\n<p><strong>Prizes and Benefits</strong></p>\n<ul>\n<li><strong>Cash Prize Pool:</strong> To be announced.</li>\n<li><strong>Additional Benefits:</strong> AI and Cloud Credits.</li>\n</ul>\n<p>Further prize details will be announced by the organising team.</p>\n<p><strong>Registration</strong></p>\n<ul>\n<li>Registration fees: ₹400</li>\n</ul>\n<p><strong>8. Organiser Contact</strong></p>\n<ul>\n<li>AWS Student Builder Group</li>\n<li>Sathyabama Institute of Science and Technology, Chennai</li>\n</ul>",
+  "organisation": {
+   "name": "Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu"
+  },
+  "regnRequirements": {
+   "end_regn_dt": "2027-01-05T23:00:00+05:30",
+   "min_team_size": 3,
+   "max_team_size": 5
+  },
+  "address_with_country_logo": {
+   "city": "Gandhi Nagar",
+   "state": "Tamil Nadu"
+  },
+  "prizes": [],
+  "filters": [
+   {
+    "name": "Engineering Students",
+    "type": "eligible"
+   },
+   {
+    "name": "Postgraduate",
+    "type": "eligible"
+   },
+   {
+    "name": "Undergraduate",
+    "type": "eligible"
+   }
+  ]
+ },
+ "detail": {
+  "payment_services": [],
+  "rounds": [
+   {
+    "details": [
+     {
+      "title": "Application Screening",
+      "start_date": "2026-11-28T00:00:00+05:30",
+      "end_date": "2027-01-05T23:00:00+05:30"
+     }
+    ]
+   }
+  ]
+ }
+}
