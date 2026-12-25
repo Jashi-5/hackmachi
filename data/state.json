@@ -1,6 +1,6 @@
 {
  "unstop": {
-  "lastGood": "2026-12-25T20:09:55.289Z",
+  "lastGood": "2026-12-25T20:16:45.388Z",
   "listings": [
    {
     "organiser": "Indian Institute of Technology (IIT), Madras",
@@ -1050,7 +1050,7 @@
      "max": 2
     },
     "prize": null,
-    "registrations": 4168,
+    "registrations": 4176,
     "eligibility": [
      "All"
     ],
@@ -1736,7 +1736,7 @@
      "max": 2
     },
     "prize": 230000,
-    "registrations": 253,
+    "registrations": 255,
     "eligibility": [
      "All"
     ],
@@ -1797,7 +1797,7 @@
      "max": 2
     },
     "prize": 135000,
-    "registrations": 2011,
+    "registrations": 2012,
     "eligibility": [
      "All"
     ],
@@ -5679,7 +5679,7 @@
      "max": 4
     },
     "prize": 100000,
-    "registrations": 2748,
+    "registrations": 2749,
     "eligibility": [
      "All"
     ],
@@ -6087,7 +6087,7 @@
      "max": 4
     },
     "prize": 450000,
-    "registrations": 173,
+    "registrations": 174,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -6830,7 +6830,7 @@
      "max": 4
     },
     "prize": 450000,
-    "registrations": 2014,
+    "registrations": 2015,
     "eligibility": [
      "All"
     ],
@@ -7794,7 +7794,7 @@
      "max": 4
     },
     "prize": 3550000,
-    "registrations": 1199,
+    "registrations": 1200,
     "eligibility": [
      "All"
     ],
@@ -9388,7 +9388,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 622,
+    "registrations": 623,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -10247,7 +10247,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 7810,
+    "registrations": 7811,
     "eligibility": [
      "All"
     ],
@@ -10308,7 +10308,7 @@
      "max": 5
     },
     "prize": 500000,
-    "registrations": 52290,
+    "registrations": 52294,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -11623,7 +11623,7 @@
   ]
  },
  "knowafest": {
-  "lastGood": "2026-12-25T20:09:55.289Z",
+  "lastGood": "2026-12-25T20:16:45.388Z",
   "listings": [
    {
     "organiser": "Sri Venkateswara College of Engineering Sriperumbudur",
@@ -12843,7 +12843,7 @@
   ]
  },
  "devfolio": {
-  "lastGood": "2026-12-25T20:09:55.289Z",
+  "lastGood": "2026-12-25T20:16:45.388Z",
   "listings": [
    {
     "organiser": null,
