@@ -1,6 +1,6 @@
 {
  "unstop": {
-  "lastGood": "2026-12-25T20:16:45.388Z",
+  "lastGood": "2026-12-25T20:20:00.645Z",
   "listings": [
    {
     "organiser": "Indian Institute of Technology (IIT), Madras",
@@ -1506,7 +1506,7 @@
      "max": 4
     },
     "prize": 30000,
-    "registrations": 11,
+    "registrations": 12,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5679,7 +5679,7 @@
      "max": 4
     },
     "prize": 100000,
-    "registrations": 2749,
+    "registrations": 2751,
     "eligibility": [
      "All"
     ],
@@ -7794,7 +7794,7 @@
      "max": 4
     },
     "prize": 3550000,
-    "registrations": 1200,
+    "registrations": 1201,
     "eligibility": [
      "All"
     ],
@@ -10308,7 +10308,7 @@
      "max": 5
     },
     "prize": 500000,
-    "registrations": 52294,
+    "registrations": 52298,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -11623,7 +11623,7 @@
   ]
  },
  "knowafest": {
-  "lastGood": "2026-12-25T20:16:45.388Z",
+  "lastGood": "2026-12-25T20:20:00.645Z",
   "listings": [
    {
     "organiser": "Sri Venkateswara College of Engineering Sriperumbudur",
@@ -12843,7 +12843,7 @@
   ]
  },
  "devfolio": {
-  "lastGood": "2026-12-25T20:16:45.388Z",
+  "lastGood": "2026-12-25T20:20:00.645Z",
   "listings": [
    {
     "organiser": null,
@@ -13635,84 +13635,6 @@
    },
    {
     "organiser": null,
-    "city": "Kolkata",
-    "state": "West Bengal",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-03-27T03:30:00.000Z",
-    "end": "2027-03-28T03:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-03-01T03:30:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 0,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://hacktonix-27.devfolio.co/",
-    "page": "https://hacktonix-27.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-hacktonix-27",
-    "title": "Hacktonix '27"
-   },
-   {
-    "organiser": null,
-    "city": "Ujjain",
-    "state": "Madhya Pradesh",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-01-04T02:30:00.000Z",
-    "end": "2027-01-04T10:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-03T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 3
-    },
-    "prize": null,
-    "registrations": 0,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
-    "page": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-incursion-of-coders-hackathon-hour",
-    "title": "Incursion of Coders -Hackathon (8 Hour)"
-   },
-   {
-    "organiser": null,
     "city": "Patiala",
     "state": "Punjab",
     "mode": "offline",
@@ -13752,45 +13674,6 @@
    },
    {
     "organiser": null,
-    "city": null,
-    "state": null,
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-02-13T11:30:00.000Z",
-    "end": "2027-02-14T11:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-15T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 3,
-     "max": 6
-    },
-    "prize": null,
-    "registrations": 0,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://coderave-2.devfolio.co/",
-    "page": "https://coderave-2.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-coderave-2",
-    "title": "CODERAVE 2.0"
-   },
-   {
-    "organiser": null,
     "city": "Mumbai",
     "state": "Maharashtra",
     "mode": "offline",
@@ -13823,10 +13706,205 @@
     "page": "https://off-the-way.devfolio.co/",
     "tnHint": false,
     "updatedAt": null,
-    "missing": true,
+    "missing": false,
     "source": "devfolio",
     "key": "devfolio-off-the-way",
     "title": "Off The Way"
+   },
+   {
+    "organiser": null,
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-03-27T05:30:00.000Z",
+    "end": "2027-03-28T10:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-03-14T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://educathon.devfolio.co/",
+    "page": "https://educathon.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": false,
+    "source": "devfolio",
+    "key": "devfolio-educathon",
+    "title": "EDUC-A-THON '27"
+   },
+   {
+    "organiser": null,
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-04-21T18:30:00.000Z",
+    "end": "2027-05-14T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2027-04-21T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://susegad-sprint-1.devfolio.co/",
+    "page": "https://susegad-sprint-1.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": false,
+    "source": "devfolio",
+    "key": "devfolio-susegad-sprint-1",
+    "title": "Susegad Sprint 2027"
+   },
+   {
+    "organiser": null,
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-03-27T03:30:00.000Z",
+    "end": "2027-03-28T03:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-03-01T03:30:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://hacktonix-27.devfolio.co/",
+    "page": "https://hacktonix-27.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-hacktonix-27",
+    "title": "Hacktonix '27"
+   },
+   {
+    "organiser": null,
+    "city": "Ujjain",
+    "state": "Madhya Pradesh",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-01-04T02:30:00.000Z",
+    "end": "2027-01-04T10:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-03T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 3
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
+    "page": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-incursion-of-coders-hackathon-hour",
+    "title": "Incursion of Coders -Hackathon (8 Hour)"
+   },
+   {
+    "organiser": null,
+    "city": null,
+    "state": null,
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-02-13T11:30:00.000Z",
+    "end": "2027-02-14T11:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-15T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 3,
+     "max": 6
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://coderave-2.devfolio.co/",
+    "page": "https://coderave-2.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-coderave-2",
+    "title": "CODERAVE 2.0"
    }
   ]
  }
