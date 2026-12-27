@@ -1,64 +1,23 @@
 {
  "unstop": {
-  "lastGood": "2026-12-26T05:53:25.582Z",
+  "lastGood": "2026-12-27T05:45:58.528Z",
   "listings": [
    {
-    "organiser": "Indian Institute of Technology (IIT), Madras",
+    "organiser": "Panimalar Engineering College (PEC), Chennai",
     "city": "Chennai",
     "state": "Tamil Nadu",
     "mode": "hybrid",
-    "kind": "competition",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2027-01-03T21:31:38.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 3
-    },
-    "prize": null,
-    "registrations": 9,
-    "eligibility": [
-     "All"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/competitions/catalyst-2027-the-algo-trading-challenge-shaastra-2027-iit-madras-1889866",
-    "page": "https://unstop.com/competitions/catalyst-2027-the-algo-trading-challenge-shaastra-2027-iit-madras-1889866",
-    "tnHint": false,
-    "updatedAt": "2026-12-25T19:13:04+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1889866",
-    "title": "Catalyst 2027 (The Algo Trading Challenge)",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
-    }
-   },
-   {
-    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "offline",
     "kind": "hackathon",
-    "start": null,
-    "end": null,
+    "start": "2027-01-10T18:30:00.000Z",
+    "end": "2027-02-05T06:30:00.000Z",
     "dates": [
      {
-      "at": "2027-01-01T06:42:55.000Z",
+      "at": "2027-01-07T18:30:00.000Z",
       "from": "site"
+     },
+     {
+      "at": "2027-01-08T18:29:00.000Z",
+      "from": "text"
      }
     ],
     "payDate": null,
@@ -70,27 +29,71 @@
      "markedFree": false
     },
     "team": {
-     "min": 2,
-     "max": 5
+     "min": 1,
+     "max": 4
     },
-    "prize": null,
-    "registrations": 22,
+    "prize": 18000,
+    "registrations": 1,
     "eligibility": [
      "Engineering Students",
      "Undergraduate"
     ],
-    "rounds": [],
-    "register": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
-    "page": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+    "rounds": [
+     {
+      "title": "Round 1 :- Online - Innovation Pitch",
+      "start": "2026-12-31T18:30:00.000Z",
+      "end": "2027-01-11T10:30:00.000Z"
+     },
+     {
+      "title": "Round 2 :- Offline - MVP Pitch",
+      "start": "2027-01-10T18:30:00.000Z",
+      "end": "2027-02-05T06:30:00.000Z"
+     },
+     {
+      "title": "Round 3 :- Offline - Grand Finale: Prototype Demonstration",
+      "start": "2027-01-04T18:30:00.000Z",
+      "end": "2027-01-15T06:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
+    "page": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
     "tnHint": false,
-    "updatedAt": "2026-12-24T23:12:01+05:30",
+    "updatedAt": "2026-12-26T22:21:24+05:30",
     "missing": false,
     "source": "unstop",
-    "key": "unstop-1888478",
-    "title": "CHEM-HACK ’27",
+    "key": "unstop-1891302",
+    "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
     "detail": {
      "payment_services": [],
-     "rounds": []
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round 1 :- Online - Innovation Pitch",
+         "start_date": "2027-01-01T00:00:00+05:30",
+         "end_date": "2027-01-11T16:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 2 :- Offline - MVP Pitch",
+         "start_date": "2027-01-11T00:00:00+05:30",
+         "end_date": "2027-02-05T12:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 3 :-  Offline - Grand Finale: Prototype Demonstration",
+         "start_date": "2027-01-05T00:00:00+05:30",
+         "end_date": "2027-01-15T12:00:00+05:30"
+        }
+       ]
+      }
+     ]
     }
    },
    {
@@ -120,7 +123,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 27,
+    "registrations": 30,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -214,6 +217,395 @@
     }
    },
    {
+    "organiser": "Indian Institute of Technology (IIT), Madras",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "hybrid",
+    "kind": "competition",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2027-01-03T21:31:38.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 3
+    },
+    "prize": null,
+    "registrations": 41,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/competitions/catalyst-2027-the-algo-trading-challenge-shaastra-2027-iit-madras-1889866",
+    "page": "https://unstop.com/competitions/catalyst-2027-the-algo-trading-challenge-shaastra-2027-iit-madras-1889866",
+    "tnHint": false,
+    "updatedAt": "2026-12-25T19:13:04+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1889866",
+    "title": "Catalyst 2027 (The Algo Trading Challenge)",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
+    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-01-30T03:30:00.000Z",
+    "end": "2027-01-31T07:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-01T06:42:53.000Z",
+      "from": "site"
+     },
+     {
+      "at": "2027-01-07T18:29:00.000Z",
+      "from": "text"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 3,
+     "max": 4
+    },
+    "prize": 300000,
+    "registrations": 140,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [
+     {
+      "title": "Round 1 - Prelims",
+      "start": "2027-01-09T04:30:00.000Z",
+      "end": "2027-01-10T04:30:00.000Z"
+     },
+     {
+      "title": "Offline Finale Round",
+      "start": "2027-01-30T03:30:00.000Z",
+      "end": "2027-01-31T07:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+    "page": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+    "tnHint": false,
+    "updatedAt": "2026-12-26T11:18:27+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1888373",
+    "title": "0xTi 2.0",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round 1  - Prelims",
+         "start_date": "2027-01-09T10:00:00+05:30",
+         "end_date": "2027-01-10T10:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Offline Finale Round",
+         "start_date": "2027-01-30T09:00:00+05:30",
+         "end_date": "2027-01-31T13:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2027-01-01T06:42:55.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 5
+    },
+    "prize": null,
+    "registrations": 49,
+    "eligibility": [
+     "Engineering Students",
+     "Undergraduate"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+    "page": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
+    "tnHint": false,
+    "updatedAt": "2026-12-24T23:12:01+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1888478",
+    "title": "CHEM-HACK ’27",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
+    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-01-30T03:30:00.000Z",
+    "end": "2027-01-31T07:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-01T14:27:43.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 3,
+     "max": 5
+    },
+    "prize": 300000,
+    "registrations": 307,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [
+     {
+      "title": "PPT Submission through TITANIUM 2027 WEBSITE only!!",
+      "start": "2026-12-25T18:30:00.000Z",
+      "end": "2027-01-18T18:30:00.000Z"
+     },
+     {
+      "title": "Offline Round",
+      "start": "2027-01-30T03:30:00.000Z",
+      "end": "2027-01-31T07:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
+    "page": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
+    "tnHint": false,
+    "updatedAt": "2026-12-25T22:31:47+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1885153",
+    "title": "Ti Forge 2.0",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "PPT Submission through TITANIUM 2027 WEBSITE only!!",
+         "start_date": "2026-12-26T00:00:00+05:30",
+         "end_date": "2027-01-19T00:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Offline Round",
+         "start_date": "2027-01-30T09:00:00+05:30",
+         "end_date": "2027-01-31T13:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Honda Digital Innovation India Private Ltd",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-01-09T02:30:00.000Z",
+    "end": "2027-01-09T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-03T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 3,
+     "max": 3
+    },
+    "prize": 300000,
+    "registrations": 247,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate"
+    ],
+    "rounds": [
+     {
+      "title": "Round 1: Online Qualifier",
+      "start": "2026-12-24T12:30:00.000Z",
+      "end": "2027-01-05T04:30:00.000Z"
+     },
+     {
+      "title": "Round 2: 8-hour Mobile App Hackathon",
+      "start": "2027-01-09T02:30:00.000Z",
+      "end": "2027-01-09T18:29:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+    "page": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+    "tnHint": false,
+    "updatedAt": "2026-12-24T18:26:13+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1883353",
+    "title": "SOZO",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round 1: Online Qualifier",
+         "start_date": "2026-12-24T18:00:00+05:30",
+         "end_date": "2027-01-05T10:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 2: 8-hour Mobile App Hackathon",
+         "start_date": "2027-01-09T08:00:00+05:30",
+         "end_date": "2027-01-09T23:59:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Indian Institute of Management (IIM), Tiruchirappalli (Trichy)",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "competition",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2026-12-29T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 3
+    },
+    "prize": null,
+    "registrations": 88,
+    "eligibility": [
+     "Postgraduate",
+     "Undergraduate",
+     "Management"
+    ],
+    "rounds": [
+     {
+      "title": "Quiz",
+      "start": "2026-12-29T04:30:00.000Z",
+      "end": "2026-12-30T18:29:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
+    "page": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
+    "tnHint": false,
+    "updatedAt": "2026-12-24T22:17:47+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1881184",
+    "title": "Road to Bharat - A Marketing Case Competition",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Quiz ",
+         "start_date": "2026-12-29T10:00:00+05:30",
+         "end_date": "2026-12-30T23:59:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
     "organiser": "Great Lakes Institute of Management (GLIM), Chennai",
     "city": "Chennai",
     "state": "Tamil Nadu",
@@ -240,7 +632,7 @@
      "max": 4
     },
     "prize": 125000,
-    "registrations": 14,
+    "registrations": 67,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -268,7 +660,7 @@
     "register": "https://unstop.com/competitions/rerise-great-lakes-institute-of-management-glim-chennai-1884601",
     "page": "https://unstop.com/competitions/rerise-great-lakes-institute-of-management-glim-chennai-1884601",
     "tnHint": false,
-    "updatedAt": "2026-12-25T14:25:58+05:30",
+    "updatedAt": "2026-12-26T19:28:20+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1884601",
@@ -337,7 +729,7 @@
      "max": 4
     },
     "prize": 30000,
-    "registrations": 2,
+    "registrations": 6,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -393,55 +785,6 @@
        ]
       }
      ]
-    }
-   },
-   {
-    "organiser": "Jeppiaar Engineering College (JEC), Chennai",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2027-01-05T18:30:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 2
-    },
-    "prize": null,
-    "registrations": 28,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
-    "page": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
-    "tnHint": false,
-    "updatedAt": "2026-12-23T18:53:16+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1883068",
-    "title": "INVERTIX'27",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
     }
    },
    {
@@ -522,7 +865,7 @@
      "max": 4
     },
     "prize": 22000,
-    "registrations": 2,
+    "registrations": 3,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -557,7 +900,7 @@
     "register": "https://unstop.com/competitions/social-impact-a-walk-in-their-shoes-offline-event-liba-chrysalis-2027-loyola-institute-of-business-administ-1845586",
     "page": "https://unstop.com/competitions/social-impact-a-walk-in-their-shoes-offline-event-liba-chrysalis-2027-loyola-institute-of-business-administ-1845586",
     "tnHint": false,
-    "updatedAt": "2026-12-23T16:10:50+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1845586",
@@ -605,82 +948,133 @@
     }
    },
    {
-    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
-    "city": null,
-    "state": null,
-    "mode": "online",
+    "organiser": "JM VERTEX TECHNOLOGIES PVT LTD",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "mode": "offline",
     "kind": "hackathon",
-    "start": "2027-01-30T03:30:00.000Z",
-    "end": "2027-01-31T07:30:00.000Z",
+    "start": "2027-01-07T18:30:00.000Z",
+    "end": "2027-01-08T18:29:00.000Z",
     "dates": [
      {
-      "at": "2027-01-01T06:42:53.000Z",
+      "at": "2027-01-07T12:30:00.000Z",
       "from": "site"
-     },
-     {
-      "at": "2027-01-07T18:29:00.000Z",
-      "from": "text"
      }
     ],
     "payDate": null,
     "fee": {
-     "min": null,
-     "max": null,
+     "min": 149,
+     "max": 199,
      "unit": null,
-     "free": true,
-     "markedFree": false
+     "free": false,
+     "markedFree": true
     },
     "team": {
-     "min": 3,
-     "max": 4
+     "min": 2,
+     "max": 5
     },
-    "prize": 300000,
-    "registrations": 97,
+    "prize": null,
+    "registrations": 29,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
      "Undergraduate",
+     "School Students",
      "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
+    "page": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
+    "tnHint": false,
+    "updatedAt": "2026-12-22T23:43:15+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1882204",
+    "title": "VERTEX INNOVATE 2027",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
+    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "competition",
+    "start": "2027-01-30T10:30:00.000Z",
+    "end": "2027-01-30T11:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-18T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": 18000,
+    "registrations": 11,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Fresher",
+     "Management",
+     "Medical",
+     "Law",
      "Arts, Commerce, Sciences & Others"
     ],
     "rounds": [
      {
-      "title": "Round 1 - Prelims",
-      "start": "2027-01-09T04:30:00.000Z",
-      "end": "2027-01-10T04:30:00.000Z"
+      "title": "Round 1 – The Preliminary Challenge",
+      "start": "2027-01-30T08:30:00.000Z",
+      "end": "2027-01-30T10:31:00.000Z"
      },
      {
-      "title": "Offline Finale Round",
-      "start": "2027-01-30T03:30:00.000Z",
-      "end": "2027-01-31T07:30:00.000Z"
+      "title": "Round 2 – The Boardroom Challenge",
+      "start": "2027-01-30T10:30:00.000Z",
+      "end": "2027-01-30T11:30:00.000Z"
      }
     ],
-    "register": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
-    "page": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+    "register": "https://unstop.com/competitions/case-closed-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-1874201",
+    "page": "https://unstop.com/competitions/case-closed-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-1874201",
     "tnHint": false,
-    "updatedAt": "2026-12-26T11:18:27+05:30",
+    "updatedAt": "2026-12-21T23:22:08+05:30",
     "missing": false,
     "source": "unstop",
-    "key": "unstop-1888373",
-    "title": "0xTi 2.0",
+    "key": "unstop-1874201",
+    "title": "Case Closed – E-Summit 2027",
     "detail": {
      "payment_services": [],
      "rounds": [
       {
        "details": [
         {
-         "title": "Round 1  - Prelims",
-         "start_date": "2027-01-09T10:00:00+05:30",
-         "end_date": "2027-01-10T10:00:00+05:30"
+         "title": "Round 1 – The Preliminary Challenge",
+         "start_date": "2027-01-30T14:00:00+05:30",
+         "end_date": "2027-01-30T16:01:00+05:30"
         }
        ]
       },
       {
        "details": [
         {
-         "title": "Offline Finale Round",
-         "start_date": "2027-01-30T09:00:00+05:30",
-         "end_date": "2027-01-31T13:00:00+05:30"
+         "title": "Round 2 – The Boardroom Challenge",
+         "start_date": "2027-01-30T16:00:00+05:30",
+         "end_date": "2027-01-30T17:00:00+05:30"
         }
        ]
       }
@@ -688,16 +1082,16 @@
     }
    },
    {
-    "organiser": "Rajalakshmi Engineering College (REC), Chennai",
+    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
     "city": "Chennai",
     "state": "Tamil Nadu",
     "mode": "offline",
     "kind": "hackathon",
-    "start": "2027-01-30T03:30:00.000Z",
-    "end": "2027-01-31T07:30:00.000Z",
+    "start": "2027-01-29T12:30:00.000Z",
+    "end": "2027-01-30T10:30:00.000Z",
     "dates": [
      {
-      "at": "2027-01-01T14:27:43.000Z",
+      "at": "2027-01-18T18:29:00.000Z",
       "from": "site"
      }
     ],
@@ -710,51 +1104,168 @@
      "markedFree": false
     },
     "team": {
-     "min": 3,
-     "max": 5
+     "min": 2,
+     "max": 4
     },
-    "prize": 300000,
-    "registrations": 199,
+    "prize": 24000,
+    "registrations": 13,
     "eligibility": [
-     "All"
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Fresher",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
     ],
     "rounds": [
      {
-      "title": "PPT Submission through TITANIUM 2027 WEBSITE only!!",
-      "start": "2026-12-25T18:30:00.000Z",
-      "end": "2027-01-18T18:30:00.000Z"
+      "title": "Round 1 – IDEATION & INNOVATION CHALLENGE",
+      "start": "2026-12-23T04:30:00.000Z",
+      "end": "2027-01-26T06:30:00.000Z"
      },
      {
-      "title": "Offline Round",
-      "start": "2027-01-30T03:30:00.000Z",
-      "end": "2027-01-31T07:30:00.000Z"
+      "title": "Hackathon – Build & Demonstrate",
+      "start": "2027-01-29T12:30:00.000Z",
+      "end": "2027-01-30T10:30:00.000Z"
+     },
+     {
+      "title": "Grand Finale – Demo Day & Startup Pitch",
+      "start": "2026-12-31T03:30:00.000Z",
+      "end": "2027-01-31T06:30:00.000Z"
      }
     ],
-    "register": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
-    "page": "https://unstop.com/hackathons/ti-forge-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1885153",
+    "register": "https://unstop.com/competitions/ideathon-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-ii-1874232",
+    "page": "https://unstop.com/competitions/ideathon-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-ii-1874232",
     "tnHint": false,
-    "updatedAt": "2026-12-25T22:31:47+05:30",
+    "updatedAt": "2026-12-24T03:18:37+05:30",
     "missing": false,
     "source": "unstop",
-    "key": "unstop-1885153",
-    "title": "Ti Forge 2.0",
+    "key": "unstop-1874232",
+    "title": "Ideathon – E-Summit 2027",
     "detail": {
      "payment_services": [],
      "rounds": [
       {
        "details": [
         {
-         "title": "PPT Submission through TITANIUM 2027 WEBSITE only!!",
-         "start_date": "2026-12-26T00:00:00+05:30",
-         "end_date": "2027-01-19T00:00:00+05:30"
+         "title": "Round 1 – IDEATION & INNOVATION CHALLENGE",
+         "start_date": "2026-12-23T10:00:00+05:30",
+         "end_date": "2027-01-26T12:00:00+05:30"
         }
        ]
       },
       {
        "details": [
         {
-         "title": "Offline Round",
-         "start_date": "2027-01-30T09:00:00+05:30",
+         "title": "Hackathon – Build & Demonstrate",
+         "start_date": "2027-01-29T18:00:00+05:30",
+         "end_date": "2027-01-30T16:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Grand Finale – Demo Day & Startup Pitch",
+         "start_date": "2026-12-31T09:00:00+05:30",
+         "end_date": "2027-01-31T12:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "competition",
+    "start": "2027-01-31T03:00:00.000Z",
+    "end": "2027-01-31T07:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-10T18:29:26.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": 30000,
+    "registrations": 16,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Fresher",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [
+     {
+      "title": "Round 1 — The Idea: Online Submission",
+      "start": "2026-12-20T11:46:00.000Z",
+      "end": "2027-01-18T18:29:00.000Z"
+     },
+     {
+      "title": "The Spotlight: LinkedIn Post",
+      "start": "2026-12-21T05:09:00.000Z",
+      "end": "2027-01-18T18:29:00.000Z"
+     },
+     {
+      "title": "Round 3 – On-Campus Live Pitch",
+      "start": "2027-01-31T03:00:00.000Z",
+      "end": "2027-01-31T07:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/competitions/pitch-perfect-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturi-1874130",
+    "page": "https://unstop.com/competitions/pitch-perfect-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturi-1874130",
+    "tnHint": false,
+    "updatedAt": "2026-12-21T22:43:03+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1874130",
+    "title": "Pitch Perfect – E-Summit 2027",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round 1 — The Idea: Online Submission",
+         "start_date": "2026-12-20T17:16:00+05:30",
+         "end_date": "2027-01-18T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "The Spotlight: LinkedIn Post",
+         "start_date": "2026-12-21T10:39:00+05:30",
+         "end_date": "2027-01-18T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 3 – On-Campus Live Pitch",
+         "start_date": "2027-01-31T08:30:00+05:30",
          "end_date": "2027-01-31T13:00:00+05:30"
         }
        ]
@@ -763,93 +1274,16 @@
     }
    },
    {
-    "organiser": "Honda Digital Innovation India Private Ltd",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": "2027-01-09T02:30:00.000Z",
-    "end": "2027-01-09T18:29:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-03T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 3,
-     "max": 3
-    },
-    "prize": 300000,
-    "registrations": 134,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1: Online Qualifier",
-      "start": "2026-12-24T12:30:00.000Z",
-      "end": "2027-01-05T04:30:00.000Z"
-     },
-     {
-      "title": "Round 2: 8-hour Mobile App Hackathon",
-      "start": "2027-01-09T02:30:00.000Z",
-      "end": "2027-01-09T18:29:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
-    "page": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
-    "tnHint": false,
-    "updatedAt": "2026-12-24T18:26:13+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1883353",
-    "title": "SOZO",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1: Online Qualifier",
-         "start_date": "2026-12-24T18:00:00+05:30",
-         "end_date": "2027-01-05T10:00:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 2: 8-hour Mobile App Hackathon",
-         "start_date": "2027-01-09T08:00:00+05:30",
-         "end_date": "2027-01-09T23:59:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Indian Institute of Management (IIM), Tiruchirappalli (Trichy)",
-    "city": null,
-    "state": null,
-    "mode": "online",
+    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "hybrid",
     "kind": "competition",
-    "start": null,
-    "end": null,
+    "start": "2027-01-30T04:30:00.000Z",
+    "end": "2027-01-30T07:30:00.000Z",
     "dates": [
      {
-      "at": "2026-12-29T18:29:00.000Z",
+      "at": "2027-01-24T18:29:00.000Z",
       "from": "site"
      }
     ],
@@ -865,41 +1299,112 @@
      "min": 1,
      "max": 3
     },
-    "prize": null,
-    "registrations": 51,
+    "prize": 6000,
+    "registrations": 10,
     "eligibility": [
+     "Engineering Students",
      "Postgraduate",
      "Undergraduate",
-     "Management"
+     "Fresher",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
     ],
     "rounds": [
      {
-      "title": "Quiz",
-      "start": "2026-12-29T04:30:00.000Z",
-      "end": "2026-12-30T18:29:00.000Z"
+      "title": "Round 1 – Decode the product (Online)",
+      "start": "2026-12-20T11:27:00.000Z",
+      "end": "2027-01-20T18:29:00.000Z"
+     },
+     {
+      "title": "Deep Dive & Final Presentation (On-Campus)",
+      "start": "2027-01-30T04:30:00.000Z",
+      "end": "2027-01-30T07:30:00.000Z"
      }
     ],
-    "register": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
-    "page": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
+    "register": "https://unstop.com/competitions/product-teardown-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufact-1874168",
+    "page": "https://unstop.com/competitions/product-teardown-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufact-1874168",
     "tnHint": false,
-    "updatedAt": "2026-12-24T22:17:47+05:30",
+    "updatedAt": "2026-12-24T03:06:26+05:30",
     "missing": false,
     "source": "unstop",
-    "key": "unstop-1881184",
-    "title": "Road to Bharat - A Marketing Case Competition",
+    "key": "unstop-1874168",
+    "title": "Product Teardown – E-Summit 2027",
     "detail": {
      "payment_services": [],
      "rounds": [
       {
        "details": [
         {
-         "title": "Quiz ",
-         "start_date": "2026-12-29T10:00:00+05:30",
-         "end_date": "2026-12-30T23:59:00+05:30"
+         "title": "Round 1 – Decode the product (Online)",
+         "start_date": "2026-12-20T16:57:00+05:30",
+         "end_date": "2027-01-20T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Deep Dive & Final Presentation (On-Campus)",
+         "start_date": "2027-01-30T10:00:00+05:30",
+         "end_date": "2027-01-30T13:00:00+05:30"
         }
        ]
       }
      ]
+    }
+   },
+   {
+    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "competition",
+    "start": "2027-01-30T18:30:00.000Z",
+    "end": "2027-01-31T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-24T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": 12000,
+    "registrations": 10,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Fresher",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/competitions/bid-build-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-i-1874274",
+    "page": "https://unstop.com/competitions/bid-build-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-i-1874274",
+    "tnHint": false,
+    "updatedAt": "2026-12-21T11:49:00+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1874274",
+    "title": "Bid & Build – E-Summit 2027",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
     }
    },
    {
@@ -929,7 +1434,7 @@
      "max": 3
     },
     "prize": 500000,
-    "registrations": 145,
+    "registrations": 192,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -1024,16 +1529,16 @@
     }
    },
    {
-    "organiser": "Internet and Mobile Association of India",
+    "organiser": "Jeppiaar Engineering College (JEC), Chennai",
     "city": null,
     "state": null,
     "mode": "online",
     "kind": "hackathon",
-    "start": "2027-02-15T05:30:00.000Z",
-    "end": "2027-02-18T18:29:00.000Z",
+    "start": null,
+    "end": null,
     "dates": [
      {
-      "at": "2027-01-02T18:29:00.000Z",
+      "at": "2027-01-05T18:30:00.000Z",
       "from": "site"
      }
     ],
@@ -1050,118 +1555,87 @@
      "max": 2
     },
     "prize": null,
-    "registrations": 4385,
+    "registrations": 33,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+    "page": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+    "tnHint": false,
+    "updatedAt": "2026-12-23T18:53:16+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1883068",
+    "title": "INVERTIX'27",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
+    "organiser": "Xyron.one",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-01-26T16:30:00.000Z",
+    "end": "2027-01-26T20:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-25T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 2
+    },
+    "prize": 230000,
+    "registrations": 301,
     "eligibility": [
      "All"
     ],
     "rounds": [
      {
-      "title": "Idea Submission Round",
-      "start": "2026-12-28T07:30:00.000Z",
-      "end": "2027-01-20T18:29:00.000Z"
-     },
-     {
-      "title": "Prototype Development Round",
-      "start": "2027-02-17T05:30:00.000Z",
-      "end": "2027-03-31T18:29:00.000Z"
-     },
-     {
-      "title": "Final Showcase & Live Presentation",
-      "start": "2027-02-15T05:30:00.000Z",
-      "end": "2027-02-18T18:29:00.000Z"
+      "title": "CTF",
+      "start": "2027-01-26T16:30:00.000Z",
+      "end": "2027-01-26T20:30:00.000Z"
      }
     ],
-    "register": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
-    "page": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+    "register": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
+    "page": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
     "tnHint": false,
-    "updatedAt": "2026-12-24T10:21:10+05:30",
+    "updatedAt": "2026-12-23T17:22:07+05:30",
     "missing": false,
     "source": "unstop",
-    "key": "unstop-1814354",
-    "title": "India AI Fest 2027 | AI Hackathon",
+    "key": "unstop-1881178",
+    "title": "XYRON FLAGFALL 2027",
     "detail": {
      "payment_services": [],
      "rounds": [
       {
        "details": [
         {
-         "title": " Idea Submission Round",
-         "start_date": "2026-12-28T13:00:00+05:30",
-         "end_date": "2027-01-20T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Prototype Development Round",
-         "start_date": "2027-02-17T11:00:00+05:30",
-         "end_date": "2027-03-31T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": " Final Showcase & Live Presentation",
-         "start_date": "2027-02-15T11:00:00+05:30",
-         "end_date": "2027-02-18T23:59:00+05:30"
+         "title": "CTF",
+         "start_date": "2027-01-26T22:00:00+05:30",
+         "end_date": "2027-01-27T02:00:00+05:30"
         }
        ]
       }
      ]
-    }
-   },
-   {
-    "organiser": "JM VERTEX TECHNOLOGIES PVT LTD",
-    "city": "Coimbatore",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-01-07T18:30:00.000Z",
-    "end": "2027-01-08T18:29:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-07T12:30:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": 149,
-     "max": 199,
-     "unit": null,
-     "free": false,
-     "markedFree": true
-    },
-    "team": {
-     "min": 2,
-     "max": 5
-    },
-    "prize": null,
-    "registrations": 27,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "School Students",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
-    "page": "https://unstop.com/hackathons/vertex-innovate-2027-jm-vertex-technologies-pvt-ltd-1882204",
-    "tnHint": false,
-    "updatedAt": "2026-12-22T23:43:15+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1882204",
-    "title": "VERTEX INNOVATE 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
     }
    },
    {
@@ -1191,7 +1665,7 @@
      "max": 5
     },
     "prize": null,
-    "registrations": 30,
+    "registrations": 38,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -1302,475 +1776,6 @@
     }
    },
    {
-    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "competition",
-    "start": "2027-01-30T10:30:00.000Z",
-    "end": "2027-01-30T11:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-18T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": 18000,
-    "registrations": 10,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1 – The Preliminary Challenge",
-      "start": "2027-01-30T08:30:00.000Z",
-      "end": "2027-01-30T10:31:00.000Z"
-     },
-     {
-      "title": "Round 2 – The Boardroom Challenge",
-      "start": "2027-01-30T10:30:00.000Z",
-      "end": "2027-01-30T11:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/case-closed-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-1874201",
-    "page": "https://unstop.com/competitions/case-closed-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-1874201",
-    "tnHint": false,
-    "updatedAt": "2026-12-21T23:22:08+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1874201",
-    "title": "Case Closed – E-Summit 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1 – The Preliminary Challenge",
-         "start_date": "2027-01-30T14:00:00+05:30",
-         "end_date": "2027-01-30T16:01:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 2 – The Boardroom Challenge",
-         "start_date": "2027-01-30T16:00:00+05:30",
-         "end_date": "2027-01-30T17:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-01-29T12:30:00.000Z",
-    "end": "2027-01-30T10:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-18T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": 24000,
-    "registrations": 11,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1 – IDEATION & INNOVATION CHALLENGE",
-      "start": "2026-12-23T04:30:00.000Z",
-      "end": "2027-01-26T06:30:00.000Z"
-     },
-     {
-      "title": "Hackathon – Build & Demonstrate",
-      "start": "2027-01-29T12:30:00.000Z",
-      "end": "2027-01-30T10:30:00.000Z"
-     },
-     {
-      "title": "Grand Finale – Demo Day & Startup Pitch",
-      "start": "2026-12-31T03:30:00.000Z",
-      "end": "2027-01-31T06:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/ideathon-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-ii-1874232",
-    "page": "https://unstop.com/competitions/ideathon-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-ii-1874232",
-    "tnHint": false,
-    "updatedAt": "2026-12-24T03:18:37+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1874232",
-    "title": "Ideathon – E-Summit 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1 – IDEATION & INNOVATION CHALLENGE",
-         "start_date": "2026-12-23T10:00:00+05:30",
-         "end_date": "2027-01-26T12:00:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Hackathon – Build & Demonstrate",
-         "start_date": "2027-01-29T18:00:00+05:30",
-         "end_date": "2027-01-30T16:00:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Grand Finale – Demo Day & Startup Pitch",
-         "start_date": "2026-12-31T09:00:00+05:30",
-         "end_date": "2027-01-31T12:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "competition",
-    "start": "2027-01-31T03:00:00.000Z",
-    "end": "2027-01-31T07:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-10T18:29:26.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 4
-    },
-    "prize": 30000,
-    "registrations": 12,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1 — The Idea: Online Submission",
-      "start": "2026-12-20T11:46:00.000Z",
-      "end": "2027-01-18T18:29:00.000Z"
-     },
-     {
-      "title": "The Spotlight: LinkedIn Post",
-      "start": "2026-12-21T05:09:00.000Z",
-      "end": "2027-01-18T18:29:00.000Z"
-     },
-     {
-      "title": "Round 3 – On-Campus Live Pitch",
-      "start": "2027-01-31T03:00:00.000Z",
-      "end": "2027-01-31T07:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/pitch-perfect-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturi-1874130",
-    "page": "https://unstop.com/competitions/pitch-perfect-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturi-1874130",
-    "tnHint": false,
-    "updatedAt": "2026-12-21T22:43:03+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1874130",
-    "title": "Pitch Perfect – E-Summit 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1 — The Idea: Online Submission",
-         "start_date": "2026-12-20T17:16:00+05:30",
-         "end_date": "2027-01-18T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "The Spotlight: LinkedIn Post",
-         "start_date": "2026-12-21T10:39:00+05:30",
-         "end_date": "2027-01-18T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 3 – On-Campus Live Pitch",
-         "start_date": "2027-01-31T08:30:00+05:30",
-         "end_date": "2027-01-31T13:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "hybrid",
-    "kind": "competition",
-    "start": "2027-01-30T04:30:00.000Z",
-    "end": "2027-01-30T07:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-24T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 3
-    },
-    "prize": 6000,
-    "registrations": 6,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1 – Decode the product (Online)",
-      "start": "2026-12-20T11:27:00.000Z",
-      "end": "2027-01-20T18:29:00.000Z"
-     },
-     {
-      "title": "Deep Dive & Final Presentation (On-Campus)",
-      "start": "2027-01-30T04:30:00.000Z",
-      "end": "2027-01-30T07:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/product-teardown-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufact-1874168",
-    "page": "https://unstop.com/competitions/product-teardown-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufact-1874168",
-    "tnHint": false,
-    "updatedAt": "2026-12-24T03:06:26+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1874168",
-    "title": "Product Teardown – E-Summit 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1 – Decode the product (Online)",
-         "start_date": "2026-12-20T16:57:00+05:30",
-         "end_date": "2027-01-20T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Deep Dive & Final Presentation (On-Campus)",
-         "start_date": "2027-01-30T10:00:00+05:30",
-         "end_date": "2027-01-30T13:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Indian Institute of Information Technology, Design and Manufacturing (IIITDM), Kancheepuram",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "competition",
-    "start": "2027-01-30T18:30:00.000Z",
-    "end": "2027-01-31T18:29:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-24T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": 12000,
-    "registrations": 8,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/competitions/bid-build-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-i-1874274",
-    "page": "https://unstop.com/competitions/bid-build-e-summit-2027-e-summit-2027-indian-institute-of-information-technology-design-and-manufacturing-i-1874274",
-    "tnHint": false,
-    "updatedAt": "2026-12-21T11:49:00+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1874274",
-    "title": "Bid & Build – E-Summit 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
-    }
-   },
-   {
-    "organiser": "Xyron.one",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": "2027-01-26T16:30:00.000Z",
-    "end": "2027-01-26T20:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-25T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 2
-    },
-    "prize": 230000,
-    "registrations": 258,
-    "eligibility": [
-     "All"
-    ],
-    "rounds": [
-     {
-      "title": "CTF",
-      "start": "2027-01-26T16:30:00.000Z",
-      "end": "2027-01-26T20:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
-    "page": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
-    "tnHint": false,
-    "updatedAt": "2026-12-23T17:22:07+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1881178",
-    "title": "XYRON FLAGFALL 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "CTF",
-         "start_date": "2027-01-26T22:00:00+05:30",
-         "end_date": "2027-01-27T02:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
     "organiser": "Product Space",
     "city": null,
     "state": null,
@@ -1797,7 +1802,7 @@
      "max": 2
     },
     "prize": 135000,
-    "registrations": 2067,
+    "registrations": 2336,
     "eligibility": [
      "All"
     ],
@@ -1918,7 +1923,7 @@
      "max": 4
     },
     "prize": 100000,
-    "registrations": 117,
+    "registrations": 142,
     "eligibility": [
      "Experienced Professionals",
      "Engineering Students",
@@ -2001,7 +2006,7 @@
      "max": 4
     },
     "prize": 290000,
-    "registrations": 135,
+    "registrations": 172,
     "eligibility": [
      "Engineering Students",
      "Undergraduate"
@@ -2051,194 +2056,6 @@
     }
    },
    {
-    "organiser": "Indian Institute of Technology (IIT), Madras",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "hybrid",
-    "kind": "competition",
-    "start": "2027-01-05T02:30:00.000Z",
-    "end": "2027-01-05T08:30:00.000Z",
-    "dates": [
-     {
-      "at": "2026-12-26T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": 30000,
-    "registrations": 1041,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1: AI & Business Aptitude Quiz (Online)",
-      "start": "2026-12-21T18:31:00.000Z",
-      "end": "2026-12-26T18:29:00.000Z"
-     },
-     {
-      "title": "Round 2: Case Study Submission (Online)",
-      "start": "2026-12-27T11:30:00.000Z",
-      "end": "2026-12-31T18:29:00.000Z"
-     },
-     {
-      "title": "Round 3: The Final Pitch (On-campus Final)",
-      "start": "2027-01-05T02:30:00.000Z",
-      "end": "2027-01-05T08:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
-    "page": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
-    "tnHint": false,
-    "updatedAt": "2026-12-24T17:24:56+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1876333",
-    "title": "Hridayam Pulse: AI x Healthcare Case Competition",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1: AI & Business Aptitude Quiz (Online)",
-         "start_date": "2026-12-22T00:01:00+05:30",
-         "end_date": "2026-12-26T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 2: Case Study Submission (Online)",
-         "start_date": "2026-12-27T17:00:00+05:30",
-         "end_date": "2026-12-31T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 3: The Final Pitch (On-campus Final)",
-         "start_date": "2027-01-05T08:00:00+05:30",
-         "end_date": "2027-01-05T14:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Great Lakes Institute of Management (GLIM), Chennai",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "competition",
-    "start": "2026-12-31T04:30:00.000Z",
-    "end": "2027-01-05T18:29:00.000Z",
-    "dates": [
-     {
-      "at": "2026-12-30T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": 20000,
-    "registrations": 204,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "The Finance Quiz",
-      "start": "2026-12-20T04:30:00.000Z",
-      "end": "2026-12-30T18:29:00.000Z"
-     },
-     {
-      "title": "Case Submission",
-      "start": "2026-12-31T04:30:00.000Z",
-      "end": "2027-01-05T18:29:00.000Z"
-     },
-     {
-      "title": "Final Round - Campus Presentation",
-      "start": "2026-12-24T04:30:00.000Z",
-      "end": "2027-01-24T10:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
-    "page": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
-    "tnHint": false,
-    "updatedAt": "2026-12-20T15:57:32+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1874225",
-    "title": "FinFUSION - The Finance Challenge | GLIM Chennai x IIT Madras",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "The Finance Quiz",
-         "start_date": "2026-12-20T10:00:00+05:30",
-         "end_date": "2026-12-30T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Case Submission",
-         "start_date": "2026-12-31T10:00:00+05:30",
-         "end_date": "2027-01-05T23:59:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Final Round - Campus Presentation",
-         "start_date": "2026-12-24T10:00:00+05:30",
-         "end_date": "2027-01-24T16:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
     "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
     "city": "Chennai",
     "state": "Tamil Nadu",
@@ -2265,7 +2082,7 @@
      "max": 2
     },
     "prize": 22000,
-    "registrations": 12,
+    "registrations": 15,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -2290,7 +2107,7 @@
     "register": "https://unstop.com/competitions/finance-polaris-ring-exchange-loyola-institute-of-business-administration-liba-chennai-1870906",
     "page": "https://unstop.com/competitions/finance-polaris-ring-exchange-loyola-institute-of-business-administration-liba-chennai-1870906",
     "tnHint": false,
-    "updatedAt": "2026-12-18T21:11:38+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1870906",
@@ -2352,86 +2169,10 @@
     },
     "team": {
      "min": 2,
-     "max": 3
-    },
-    "prize": 10500,
-    "registrations": 25,
-    "eligibility": [
-     "Postgraduate",
-     "Management"
-    ],
-    "rounds": [
-     {
-      "title": "Round 1 -Prompt the Impossible",
-      "start": "2026-12-14T06:43:00.000Z",
-      "end": "2027-02-12T18:30:00.000Z"
-     },
-     {
-      "title": "Round 2 - Sell It to the Sharks",
-      "start": "2026-12-14T06:45:00.000Z",
-      "end": "2027-02-12T18:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/competitions/ananlytics-sell-the-stars-to-sharks-loyola-institute-of-business-administration-liba-chennai-1860201",
-    "page": "https://unstop.com/competitions/ananlytics-sell-the-stars-to-sharks-loyola-institute-of-business-administration-liba-chennai-1860201",
-    "tnHint": false,
-    "updatedAt": "2026-12-23T13:28:14+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1860201",
-    "title": "Analytics - Sell the Stars to Sharks",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round 1 -Prompt the Impossible",
-         "start_date": "2026-12-14T12:13:00+05:30",
-         "end_date": "2027-02-13T00:00:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 2 - Sell It to the Sharks",
-         "start_date": "2026-12-14T12:15:00+05:30",
-         "end_date": "2027-02-13T00:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "competition",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2027-02-12T18:30:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
      "max": 4
     },
     "prize": 10500,
-    "registrations": 3,
+    "registrations": 6,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2456,7 +2197,7 @@
     "register": "https://unstop.com/competitions/nova-the-resurrection-pitch-north-star-revive-loyola-institute-of-business-administration-liba-chennai-1860381",
     "page": "https://unstop.com/competitions/nova-the-resurrection-pitch-north-star-revive-loyola-institute-of-business-administration-liba-chennai-1860381",
     "tnHint": false,
-    "updatedAt": "2026-12-13T19:34:57+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1860381",
@@ -2512,7 +2253,7 @@
      "max": 2
     },
     "prize": 10500,
-    "registrations": 6,
+    "registrations": 7,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2532,7 +2273,7 @@
     "register": "https://unstop.com/competitions/rewrite-reality-loyola-institute-of-business-administration-liba-chennai-1860271",
     "page": "https://unstop.com/competitions/rewrite-reality-loyola-institute-of-business-administration-liba-chennai-1860271",
     "tnHint": false,
-    "updatedAt": "2026-12-18T21:45:42+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1860271",
@@ -2579,7 +2320,7 @@
      "max": 4
     },
     "prize": 500000,
-    "registrations": 2,
+    "registrations": 3,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2673,7 +2414,7 @@
      "max": 1
     },
     "prize": null,
-    "registrations": 29,
+    "registrations": 30,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2740,7 +2481,7 @@
      "max": 1
     },
     "prize": 10500,
-    "registrations": 23,
+    "registrations": 25,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2770,7 +2511,7 @@
     "register": "https://unstop.com/competitions/stadium-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1848419",
     "page": "https://unstop.com/competitions/stadium-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1848419",
     "tnHint": false,
-    "updatedAt": "2026-12-18T21:28:23+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1848419",
@@ -2835,7 +2576,7 @@
      "max": 1
     },
     "prize": 22000,
-    "registrations": 4,
+    "registrations": 5,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2870,7 +2611,7 @@
     "register": "https://unstop.com/competitions/mr-ms-chrysalis-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1847962",
     "page": "https://unstop.com/competitions/mr-ms-chrysalis-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1847962",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:09:31+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1847962",
@@ -2944,7 +2685,7 @@
      "max": 4
     },
     "prize": 22000,
-    "registrations": 4,
+    "registrations": 5,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -2979,7 +2720,7 @@
     "register": "https://unstop.com/competitions/best-management-team-competition-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenn-1847956",
     "page": "https://unstop.com/competitions/best-management-team-competition-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenn-1847956",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:10:40+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1847956",
@@ -3053,7 +2794,7 @@
      "max": 4
     },
     "prize": 22000,
-    "registrations": 19,
+    "registrations": 22,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -3078,7 +2819,7 @@
     "register": "https://unstop.com/competitions/operation-guiding-star-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846050",
     "page": "https://unstop.com/competitions/operation-guiding-star-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846050",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:19:18+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1846050",
@@ -3143,7 +2884,7 @@
      "max": 3
     },
     "prize": 10500,
-    "registrations": 14,
+    "registrations": 15,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3157,7 +2898,7 @@
     "register": "https://unstop.com/competitions/ai-storyboard-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846012",
     "page": "https://unstop.com/competitions/ai-storyboard-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846012",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:20:46+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1846012",
@@ -3194,7 +2935,7 @@
      "max": 3
     },
     "prize": 10500,
-    "registrations": 24,
+    "registrations": 26,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -3203,7 +2944,7 @@
     "register": "https://unstop.com/competitions/attack-on-inequality-online-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845584",
     "page": "https://unstop.com/competitions/attack-on-inequality-online-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845584",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:27:39+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1845584",
@@ -3240,7 +2981,7 @@
      "max": 2
     },
     "prize": 10500,
-    "registrations": 9,
+    "registrations": 13,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3254,7 +2995,7 @@
     "register": "https://unstop.com/competitions/the-cxo-auction-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845475",
     "page": "https://unstop.com/competitions/the-cxo-auction-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845475",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:51:04+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1845475",
@@ -3291,7 +3032,7 @@
      "max": 5
     },
     "prize": 22000,
-    "registrations": 2,
+    "registrations": 3,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3305,7 +3046,7 @@
     "register": "https://unstop.com/competitions/beyond-the-stars-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845473",
     "page": "https://unstop.com/competitions/beyond-the-stars-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1845473",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:52:00+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1845473",
@@ -3342,7 +3083,7 @@
      "max": 3
     },
     "prize": 22000,
-    "registrations": 2,
+    "registrations": 3,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3356,7 +3097,7 @@
     "register": "https://unstop.com/competitions/twin-beacons-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843907",
     "page": "https://unstop.com/competitions/twin-beacons-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843907",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:52:57+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1843907",
@@ -3393,7 +3134,7 @@
      "max": 3
     },
     "prize": 22000,
-    "registrations": 7,
+    "registrations": 8,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -3413,7 +3154,7 @@
     "register": "https://unstop.com/competitions/aristar-the-guiding-star-for-operations-liba-chrysalis-2027-loyola-institute-of-business-administration-lib-1843904",
     "page": "https://unstop.com/competitions/aristar-the-guiding-star-for-operations-liba-chrysalis-2027-loyola-institute-of-business-administration-lib-1843904",
     "tnHint": false,
-    "updatedAt": "2026-12-18T21:19:03+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1843904",
@@ -3452,7 +3193,7 @@
     "end": null,
     "dates": [
      {
-      "at": "2027-02-12T18:30:00.000Z",
+      "at": "2027-01-02T09:50:37.000Z",
       "from": "site"
      }
     ],
@@ -3469,7 +3210,7 @@
      "max": 4
     },
     "prize": 22000,
-    "registrations": 3,
+    "registrations": 4,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3494,7 +3235,7 @@
     "register": "https://unstop.com/competitions/the-polaris-chair-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843902",
     "page": "https://unstop.com/competitions/the-polaris-chair-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843902",
     "tnHint": false,
-    "updatedAt": "2026-12-18T22:11:02+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1843902",
@@ -3546,62 +3287,11 @@
      "markedFree": false
     },
     "team": {
-     "min": 1,
-     "max": 2
-    },
-    "prize": 22000,
-    "registrations": 5,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/competitions/storm-star-the-live-crisis-room-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenna-1843898",
-    "page": "https://unstop.com/competitions/storm-star-the-live-crisis-room-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenna-1843898",
-    "tnHint": false,
-    "updatedAt": "2026-12-13T13:09:17+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1843898",
-    "title": "Storm & Star: The Live Crisis Room",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
-    }
-   },
-   {
-    "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "competition",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2027-02-12T18:30:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
      "min": 3,
      "max": 3
     },
     "prize": 22000,
-    "registrations": 28,
+    "registrations": 30,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -3626,7 +3316,7 @@
     "register": "https://unstop.com/competitions/star-hunt-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843861",
     "page": "https://unstop.com/competitions/star-hunt-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843861",
     "tnHint": false,
-    "updatedAt": "2026-12-13T12:38:32+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1843861",
@@ -3691,7 +3381,7 @@
      "max": 3
     },
     "prize": 22000,
-    "registrations": 3,
+    "registrations": 4,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3721,7 +3411,7 @@
     "register": "https://unstop.com/competitions/the-triwizard-championship-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843870",
     "page": "https://unstop.com/competitions/the-triwizard-championship-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843870",
     "tnHint": false,
-    "updatedAt": "2026-12-13T12:30:10+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1843870",
@@ -3786,7 +3476,7 @@
      "max": 3
     },
     "prize": 22000,
-    "registrations": 7,
+    "registrations": 8,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3811,7 +3501,7 @@
     "register": "https://unstop.com/quiz/liba-premier-league-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1842367",
     "page": "https://unstop.com/quiz/liba-premier-league-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1842367",
     "tnHint": false,
-    "updatedAt": "2026-12-18T21:29:58+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1842367",
@@ -3867,7 +3557,7 @@
      "max": 4
     },
     "prize": 22000,
-    "registrations": 5,
+    "registrations": 6,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -3897,7 +3587,7 @@
     "register": "https://unstop.com/competitions/the-sustainability-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843854",
     "page": "https://unstop.com/competitions/the-sustainability-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1843854",
     "tnHint": false,
-    "updatedAt": "2026-12-18T22:17:21+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1843854",
@@ -3933,57 +3623,6 @@
        ]
       }
      ]
-    }
-   },
-   {
-    "organiser": "M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "competition",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2026-12-26T14:40:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 1
-    },
-    "prize": null,
-    "registrations": 14,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management",
-     "Medical",
-     "Law",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461",
-    "page": "https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461",
-    "tnHint": false,
-    "updatedAt": "2026-11-26T00:07:24+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1828461",
-    "title": "Mobile App Club Powered By ISTE - Neural Drift '26",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
     }
    },
    {
@@ -4064,7 +3703,7 @@
      "max": 2
     },
     "prize": null,
-    "registrations": 10,
+    "registrations": 14,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4145,7 +3784,7 @@
      "max": 3
     },
     "prize": 50000,
-    "registrations": 16,
+    "registrations": 18,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4240,7 +3879,7 @@
      "max": 3
     },
     "prize": 50000,
-    "registrations": 15,
+    "registrations": 17,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4323,6 +3962,188 @@
     }
    },
    {
+    "organiser": "Internet and Mobile Association of India",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-02-15T05:30:00.000Z",
+    "end": "2027-02-18T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-02T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 2
+    },
+    "prize": null,
+    "registrations": 5356,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [
+     {
+      "title": "Idea Submission Round",
+      "start": "2026-12-28T07:30:00.000Z",
+      "end": "2027-01-20T18:29:00.000Z"
+     },
+     {
+      "title": "Prototype Development Round",
+      "start": "2027-02-17T05:30:00.000Z",
+      "end": "2027-03-31T18:29:00.000Z"
+     },
+     {
+      "title": "Final Showcase & Live Presentation",
+      "start": "2027-02-15T05:30:00.000Z",
+      "end": "2027-02-18T18:29:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+    "page": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+    "tnHint": false,
+    "updatedAt": "2026-12-24T10:21:10+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1814354",
+    "title": "India AI Fest 2027 | AI Hackathon",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": " Idea Submission Round",
+         "start_date": "2026-12-28T13:00:00+05:30",
+         "end_date": "2027-01-20T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Prototype Development Round",
+         "start_date": "2027-02-17T11:00:00+05:30",
+         "end_date": "2027-03-31T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": " Final Showcase & Live Presentation",
+         "start_date": "2027-02-15T11:00:00+05:30",
+         "end_date": "2027-02-18T23:59:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Great Lakes Institute of Management (GLIM), Chennai",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "competition",
+    "start": "2026-12-31T04:30:00.000Z",
+    "end": "2027-01-05T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2026-12-30T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": 20000,
+    "registrations": 235,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [
+     {
+      "title": "The Finance Quiz",
+      "start": "2026-12-20T04:30:00.000Z",
+      "end": "2026-12-30T18:29:00.000Z"
+     },
+     {
+      "title": "Case Submission",
+      "start": "2026-12-31T04:30:00.000Z",
+      "end": "2027-01-05T18:29:00.000Z"
+     },
+     {
+      "title": "Final Round - Campus Presentation",
+      "start": "2026-12-24T04:30:00.000Z",
+      "end": "2027-01-24T10:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
+    "page": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
+    "tnHint": false,
+    "updatedAt": "2026-12-20T15:57:32+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1874225",
+    "title": "FinFUSION - The Finance Challenge | GLIM Chennai x IIT Madras",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "The Finance Quiz",
+         "start_date": "2026-12-20T10:00:00+05:30",
+         "end_date": "2026-12-30T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Case Submission",
+         "start_date": "2026-12-31T10:00:00+05:30",
+         "end_date": "2027-01-05T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Final Round - Campus Presentation",
+         "start_date": "2026-12-24T10:00:00+05:30",
+         "end_date": "2027-01-24T16:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
     "organiser": "Vellore Institute of Technology (VIT), Vellore",
     "city": "Vellore",
     "state": "Tamil Nadu",
@@ -4349,7 +4170,7 @@
      "max": 5
     },
     "prize": null,
-    "registrations": 43,
+    "registrations": 51,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4396,7 +4217,7 @@
      "max": 4
     },
     "prize": 100000,
-    "registrations": 706,
+    "registrations": 754,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4502,7 +4323,7 @@
      "max": 2
     },
     "prize": 10500,
-    "registrations": 33,
+    "registrations": 41,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -4527,7 +4348,7 @@
     "register": "https://unstop.com/competitions/finance-equity-research-challenge-loyola-institute-of-business-administration-liba-chennai-1870807",
     "page": "https://unstop.com/competitions/finance-equity-research-challenge-loyola-institute-of-business-administration-liba-chennai-1870807",
     "tnHint": false,
-    "updatedAt": "2026-12-17T22:01:43+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1870807",
@@ -4592,7 +4413,7 @@
      "max": 5
     },
     "prize": 35000,
-    "registrations": 74,
+    "registrations": 91,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4684,7 +4505,7 @@
     "end": "2027-02-27T18:29:00.000Z",
     "dates": [
      {
-      "at": "2027-02-05T18:30:00.000Z",
+      "at": "2027-02-07T18:30:00.000Z",
       "from": "site"
      }
     ],
@@ -4701,7 +4522,7 @@
      "max": 4
     },
     "prize": 9210000,
-    "registrations": 353,
+    "registrations": 373,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4721,7 +4542,7 @@
     "register": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235",
     "page": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235",
     "tnHint": false,
-    "updatedAt": "2026-12-17T21:29:27+05:30",
+    "updatedAt": "2026-12-26T22:22:52+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1870235",
@@ -4768,7 +4589,7 @@
      "max": 4
     },
     "prize": 250000,
-    "registrations": 72,
+    "registrations": 82,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4849,7 +4670,7 @@
      "max": 6
     },
     "prize": 35000,
-    "registrations": 72,
+    "registrations": 80,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -4875,7 +4696,7 @@
     "register": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
     "page": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
     "tnHint": false,
-    "updatedAt": "2026-12-25T21:25:22+05:30",
+    "updatedAt": "2026-12-27T07:50:32+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1858130",
@@ -4944,7 +4765,7 @@
      "max": 4
     },
     "prize": 300000,
-    "registrations": 40,
+    "registrations": 46,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5006,15 +4827,15 @@
     "state": "Tamil Nadu",
     "mode": "hybrid",
     "kind": "hackathon",
-    "start": "2027-01-15T18:30:00.000Z",
-    "end": "2027-01-17T18:29:00.000Z",
+    "start": "2027-01-22T18:30:00.000Z",
+    "end": "2027-01-24T18:29:00.000Z",
     "dates": [
      {
-      "at": "2027-01-02T18:30:00.000Z",
+      "at": "2027-01-09T18:30:00.000Z",
       "from": "site"
      },
      {
-      "at": "2027-01-04T18:29:00.000Z",
+      "at": "2027-01-07T18:29:00.000Z",
       "from": "text"
      }
     ],
@@ -5031,7 +4852,7 @@
      "max": 4
     },
     "prize": 240000,
-    "registrations": 250,
+    "registrations": 274,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5045,7 +4866,7 @@
     "register": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
     "page": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
     "tnHint": false,
-    "updatedAt": "2026-12-16T10:00:03+05:30",
+    "updatedAt": "2026-12-27T01:38:28+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1866812",
@@ -5082,7 +4903,7 @@
      "max": 4
     },
     "prize": 150000,
-    "registrations": 179,
+    "registrations": 215,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5177,7 +4998,7 @@
      "max": 1
     },
     "prize": 300000,
-    "registrations": 1134,
+    "registrations": 1209,
     "eligibility": [
      "All"
     ],
@@ -5238,7 +5059,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 148,
+    "registrations": 156,
     "eligibility": [
      "All"
     ],
@@ -5331,7 +5152,7 @@
      "max": 4
     },
     "prize": 200000,
-    "registrations": 113,
+    "registrations": 118,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5418,7 +5239,7 @@
      "max": 3
     },
     "prize": null,
-    "registrations": 771,
+    "registrations": 799,
     "eligibility": [
      "All"
     ],
@@ -5463,7 +5284,7 @@
      "max": 5
     },
     "prize": 200000,
-    "registrations": 341,
+    "registrations": 367,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5542,7 +5363,7 @@
      "max": 1
     },
     "prize": 70000,
-    "registrations": 34865,
+    "registrations": 34935,
     "eligibility": [
      "All"
     ],
@@ -5599,11 +5420,87 @@
      "markedFree": false
     },
     "team": {
+     "min": 2,
+     "max": 3
+    },
+    "prize": 10500,
+    "registrations": 36,
+    "eligibility": [
+     "Postgraduate",
+     "Management"
+    ],
+    "rounds": [
+     {
+      "title": "Round 1 -Prompt the Impossible",
+      "start": "2026-12-14T06:43:00.000Z",
+      "end": "2027-02-12T18:30:00.000Z"
+     },
+     {
+      "title": "Round 2 - Sell It to the Sharks",
+      "start": "2026-12-14T06:45:00.000Z",
+      "end": "2027-02-12T18:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/competitions/ananlytics-sell-the-stars-to-sharks-loyola-institute-of-business-administration-liba-chennai-1860201",
+    "page": "https://unstop.com/competitions/ananlytics-sell-the-stars-to-sharks-loyola-institute-of-business-administration-liba-chennai-1860201",
+    "tnHint": false,
+    "updatedAt": "2026-12-26T15:41:02+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1860201",
+    "title": "Analytics - Sell the Stars to Sharks",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round 1 -Prompt the Impossible",
+         "start_date": "2026-12-14T12:13:00+05:30",
+         "end_date": "2027-02-13T00:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 2 - Sell It to the Sharks",
+         "start_date": "2026-12-14T12:15:00+05:30",
+         "end_date": "2027-02-13T00:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "competition",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2027-02-12T18:30:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
      "min": 3,
      "max": 3
     },
     "prize": 10500,
-    "registrations": 35,
+    "registrations": 40,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -5623,7 +5520,7 @@
     "register": "https://unstop.com/competitions/operations-chain-compass-operations-scm-challenge-loyola-institute-of-business-administration-liba-chennai-1860597",
     "page": "https://unstop.com/competitions/operations-chain-compass-operations-scm-challenge-loyola-institute-of-business-administration-liba-chennai-1860597",
     "tnHint": false,
-    "updatedAt": "2026-12-18T21:34:23+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1860597",
@@ -5646,81 +5543,6 @@
          "title": "Round 2 - Case Study Competition",
          "start_date": "2026-12-14T15:21:00+05:30",
          "end_date": "2027-02-13T00:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "DevHarbour",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": "2027-01-03T05:30:00.000Z",
-    "end": "2027-01-03T11:31:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-01T18:30:57.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 1
-    },
-    "prize": 13000,
-    "registrations": 4247,
-    "eligibility": [
-     "All"
-    ],
-    "rounds": [
-     {
-      "title": "Registration",
-      "start": "2026-12-12T18:30:00.000Z",
-      "end": "2027-01-01T18:30:00.000Z"
-     },
-     {
-      "title": "Problem Statement Release & Submission",
-      "start": "2027-01-03T05:30:00.000Z",
-      "end": "2027-01-03T11:31:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
-    "page": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
-    "tnHint": false,
-    "updatedAt": "2026-12-26T11:17:07+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1859609",
-    "title": "ASIA Hackathon",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Registration",
-         "start_date": "2026-12-13T00:00:00+05:30",
-         "end_date": "2027-01-02T00:00:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Problem Statement Release & Submission",
-         "start_date": "2027-01-03T11:00:00+05:30",
-         "end_date": "2027-01-03T17:01:00+05:30"
         }
        ]
       }
@@ -5754,7 +5576,7 @@
      "max": 4
     },
     "prize": 100000,
-    "registrations": 2797,
+    "registrations": 2961,
     "eligibility": [
      "All"
     ],
@@ -5829,7 +5651,7 @@
      "max": 4
     },
     "prize": 600000,
-    "registrations": 228,
+    "registrations": 251,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -5880,7 +5702,7 @@
      "max": 4
     },
     "prize": 75000,
-    "registrations": 1257,
+    "registrations": 1367,
     "eligibility": [
      "All"
     ],
@@ -5983,7 +5805,7 @@
      "max": 4
     },
     "prize": 75000,
-    "registrations": 1372,
+    "registrations": 1512,
     "eligibility": [
      "All"
     ],
@@ -6086,7 +5908,7 @@
      "max": 6
     },
     "prize": 35000,
-    "registrations": 1044,
+    "registrations": 1078,
     "eligibility": [
      "Engineering Students",
      "Undergraduate"
@@ -6162,7 +5984,7 @@
      "max": 4
     },
     "prize": 450000,
-    "registrations": 175,
+    "registrations": 185,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -6196,99 +6018,6 @@
          "title": "NISM Ideathon 2026 submission form",
          "start_date": "2026-12-09T10:39:00+05:30",
          "end_date": "2026-12-31T10:39:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "organiser": "BuildX",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": "2027-01-05T04:30:59.000Z",
-    "end": "2027-01-08T04:31:59.000Z",
-    "dates": [
-     {
-      "at": "2026-12-28T04:30:39.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 2875,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Round - 1 - MeetAndHack Hackathon",
-      "start": "2026-12-29T04:30:54.000Z",
-      "end": "2026-12-30T12:31:54.000Z"
-     },
-     {
-      "title": "Round 2: Functional Product Development",
-      "start": "2026-12-31T04:30:58.000Z",
-      "end": "2027-01-03T04:31:58.000Z"
-     },
-     {
-      "title": "Round 3: Final Product Improvement",
-      "start": "2027-01-05T04:30:59.000Z",
-      "end": "2027-01-08T04:31:59.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
-    "page": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
-    "tnHint": false,
-    "updatedAt": "2026-12-20T14:58:54+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1847820",
-    "title": "MeetAndHack Hackathon",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Round - 1 - MeetAndHack Hackathon",
-         "start_date": "2026-12-29T10:00:54+05:30",
-         "end_date": "2026-12-30T18:01:54+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 2: Functional Product Development",
-         "start_date": "2026-12-31T10:00:58+05:30",
-         "end_date": "2027-01-03T10:01:58+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Round 3: Final Product Improvement",
-         "start_date": "2027-01-05T10:00:59+05:30",
-         "end_date": "2027-01-08T10:01:59+05:30"
         }
        ]
       }
@@ -6405,7 +6134,7 @@
      "max": 5
     },
     "prize": 150000,
-    "registrations": 1713,
+    "registrations": 1789,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -6498,7 +6227,7 @@
      "max": 4
     },
     "prize": 10500,
-    "registrations": 33,
+    "registrations": 37,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -6518,7 +6247,7 @@
     "register": "https://unstop.com/competitions/the-human-constellation-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846051",
     "page": "https://unstop.com/competitions/the-human-constellation-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chennai-1846051",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:18:07+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1846051",
@@ -6574,7 +6303,7 @@
      "max": 4
     },
     "prize": 22000,
-    "registrations": 58,
+    "registrations": 64,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -6599,7 +6328,7 @@
     "register": "https://unstop.com/competitions/polaris-marketing-impact-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-che-1845476",
     "page": "https://unstop.com/competitions/polaris-marketing-impact-challenge-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-che-1845476",
     "tnHint": false,
-    "updatedAt": "2026-12-13T13:49:03+05:30",
+    "updatedAt": "2026-12-26T15:41:02+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1845476",
@@ -6638,6 +6367,54 @@
     }
    },
    {
+    "organiser": "Droidecks",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2026-12-27T18:30:05.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": 200000,
+    "registrations": 2388,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+    "page": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+    "tnHint": false,
+    "updatedAt": "2026-12-26T22:50:16+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1786652",
+    "title": "VYTRON'26 Hackathon",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
     "organiser": "Beunwrapd",
     "city": null,
     "state": null,
@@ -6664,7 +6441,7 @@
      "max": 4
     },
     "prize": 450000,
-    "registrations": 2344,
+    "registrations": 2450,
     "eligibility": [
      "All"
     ],
@@ -6767,7 +6544,7 @@
      "max": 4
     },
     "prize": 50000,
-    "registrations": 58,
+    "registrations": 68,
     "eligibility": [
      "School Students"
     ],
@@ -6812,7 +6589,7 @@
      "max": 4
     },
     "prize": 450000,
-    "registrations": 2024,
+    "registrations": 2094,
     "eligibility": [
      "All"
     ],
@@ -6915,7 +6692,7 @@
      "max": 4
     },
     "prize": 22500,
-    "registrations": 272,
+    "registrations": 271,
     "eligibility": [
      "Engineering Students",
      "Undergraduate"
@@ -6924,7 +6701,7 @@
     "register": "https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
     "page": "https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
     "tnHint": false,
-    "updatedAt": "2026-12-21T17:16:50+05:30",
+    "updatedAt": "2026-12-26T11:41:11+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1825823",
@@ -6965,7 +6742,7 @@
      "max": 5
     },
     "prize": 250000,
-    "registrations": 921,
+    "registrations": 930,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -7005,7 +6782,7 @@
     "register": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
     "page": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
     "tnHint": false,
-    "updatedAt": "2026-12-02T21:08:47+05:30",
+    "updatedAt": "2026-12-26T19:57:39+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1794479",
@@ -7092,7 +6869,7 @@
      "max": 4
     },
     "prize": 300000,
-    "registrations": 2495,
+    "registrations": 2682,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -7118,7 +6895,7 @@
     "register": "https://unstop.com/competitions/design-hacks-beyond-the-blueprint-competition-ceg-tech-forum-1836828",
     "page": "https://unstop.com/competitions/design-hacks-beyond-the-blueprint-competition-ceg-tech-forum-1836828",
     "tnHint": false,
-    "updatedAt": "2026-12-02T18:39:48+05:30",
+    "updatedAt": "2026-12-26T15:56:49+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1836828",
@@ -7183,7 +6960,7 @@
      "max": 4
     },
     "prize": 1500000,
-    "registrations": 2227,
+    "registrations": 2371,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -7262,7 +7039,7 @@
      "max": 2
     },
     "prize": 150000,
-    "registrations": 3062,
+    "registrations": 3144,
     "eligibility": [
      "All"
     ],
@@ -7365,7 +7142,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 310,
+    "registrations": 311,
     "eligibility": [
      "Engineering Students",
      "Undergraduate",
@@ -7383,6 +7160,81 @@
     "detail": {
      "payment_services": [],
      "rounds": []
+    }
+   },
+   {
+    "organiser": "Malaviya National Institute of Technology (MNIT), Jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-01-16T02:30:00.000Z",
+    "end": "2027-01-17T02:30:00.000Z",
+    "dates": [
+     {
+      "at": "2026-12-28T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 5
+    },
+    "prize": 1000000,
+    "registrations": 3540,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [
+     {
+      "title": "PPT Submission",
+      "start": "2026-12-10T18:30:00.000Z",
+      "end": "2027-01-01T18:29:00.000Z"
+     },
+     {
+      "title": "Offline Round",
+      "start": "2027-01-16T02:30:00.000Z",
+      "end": "2027-01-17T02:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+    "page": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+    "tnHint": false,
+    "updatedAt": "2026-12-07T01:55:46+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1833609",
+    "title": "Genisys - World's Largest Agentic AI Hackathon",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "PPT Submission",
+         "start_date": "2026-12-11T00:00:00+05:30",
+         "end_date": "2027-01-01T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Offline Round",
+         "start_date": "2027-01-16T08:00:00+05:30",
+         "end_date": "2027-01-17T08:00:00+05:30"
+        }
+       ]
+      }
+     ]
     }
    },
    {
@@ -7412,7 +7264,7 @@
      "max": 3
     },
     "prize": null,
-    "registrations": 264,
+    "registrations": 267,
     "eligibility": [
      "All"
     ],
@@ -7491,7 +7343,7 @@
      "max": 6
     },
     "prize": null,
-    "registrations": 534,
+    "registrations": 594,
     "eligibility": [
      "All"
     ],
@@ -7526,74 +7378,6 @@
     }
    },
    {
-    "organiser": "Panimalar Engineering College (PEC), Chennai",
-    "city": "Thiruvallur",
-    "state": "Tamil Nadu",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2026-12-26T18:27:22.000Z",
-      "from": "site"
-     },
-     {
-      "at": "2026-12-20T18:29:00.000Z",
-      "from": "text"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 3,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 1305,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "rounds": [
-     {
-      "title": "Preliminary Round – DataXScape2.0",
-      "start": "2026-12-26T05:00:00.000Z",
-      "end": "2026-12-26T17:30:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
-    "page": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
-    "tnHint": false,
-    "updatedAt": "2026-12-25T22:50:09+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1834806",
-    "title": "DATAXSCAPE 2.0",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Preliminary Round – DataXScape2.0",
-         "start_date": "2026-12-26T10:30:00+05:30",
-         "end_date": "2026-12-26T23:00:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
     "organiser": "Gyan Setu",
     "city": null,
     "state": null,
@@ -7603,7 +7387,7 @@
     "end": "2027-01-14T17:00:00.000Z",
     "dates": [
      {
-      "at": "2026-12-26T18:30:00.000Z",
+      "at": "2026-12-28T16:30:00.000Z",
       "from": "site"
      }
     ],
@@ -7620,7 +7404,7 @@
      "max": 4
     },
     "prize": 559800,
-    "registrations": 3576,
+    "registrations": 3661,
     "eligibility": [
      "All"
     ],
@@ -7644,7 +7428,7 @@
     "register": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
     "page": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
     "tnHint": false,
-    "updatedAt": "2026-12-26T07:58:08+05:30",
+    "updatedAt": "2026-12-27T11:04:24+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1837448",
@@ -7713,7 +7497,7 @@
      "max": 5
     },
     "prize": null,
-    "registrations": 2036,
+    "registrations": 2072,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -7776,7 +7560,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 2010,
+    "registrations": 2124,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -7842,6 +7626,81 @@
     }
    },
    {
+    "organiser": "SIEEDS",
+    "city": "Delhi",
+    "state": "Delhi",
+    "mode": "hybrid",
+    "kind": "hackathon",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2027-01-19T18:30:05.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 3317,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [
+     {
+      "title": "Online Round",
+      "start": "2026-11-25T18:30:00.000Z",
+      "end": "2027-01-20T06:30:00.000Z"
+     },
+     {
+      "title": "Offline Round",
+      "start": "2027-01-15T02:00:00.000Z",
+      "end": "2027-01-16T14:00:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867",
+    "page": "https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867",
+    "tnHint": false,
+    "updatedAt": "2026-12-25T18:41:13+05:30",
+    "missing": false,
+    "source": "unstop",
+    "key": "unstop-1826867",
+    "title": "UNIVION: CHRONOS DE NOVO",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Online Round",
+         "start_date": "2026-11-26T00:00:00+05:30",
+         "end_date": "2027-01-20T12:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Offline Round",
+         "start_date": "2027-01-15T07:30:00+05:30",
+         "end_date": "2027-01-16T19:30:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
     "organiser": "404 Afterhours",
     "city": "Delhi",
     "state": "Delhi",
@@ -7868,7 +7727,7 @@
      "max": 4
     },
     "prize": 3550000,
-    "registrations": 1209,
+    "registrations": 1243,
     "eligibility": [
      "All"
     ],
@@ -7985,7 +7844,7 @@
      "max": 3
     },
     "prize": 60000,
-    "registrations": 119,
+    "registrations": 121,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -8080,7 +7939,7 @@
      "max": 4
     },
     "prize": 20000,
-    "registrations": 216,
+    "registrations": 217,
     "eligibility": [
      "All"
     ],
@@ -8155,7 +8014,7 @@
      "max": 3
     },
     "prize": 50000,
-    "registrations": 156,
+    "registrations": 162,
     "eligibility": [
      "Postgraduate",
      "Management"
@@ -8245,7 +8104,7 @@
      "max": 3
     },
     "prize": 50000,
-    "registrations": 57,
+    "registrations": 58,
     "eligibility": [
      "Engineering Students",
      "Undergraduate",
@@ -8339,7 +8198,7 @@
      "max": 4
     },
     "prize": 80000,
-    "registrations": 90,
+    "registrations": 92,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -8434,7 +8293,7 @@
      "max": 3
     },
     "prize": 100000,
-    "registrations": 80,
+    "registrations": 85,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -8529,7 +8388,7 @@
      "max": 3
     },
     "prize": 30000,
-    "registrations": 516,
+    "registrations": 539,
     "eligibility": [
      "All"
     ],
@@ -8574,7 +8433,7 @@
      "max": 4
     },
     "prize": 50000,
-    "registrations": 71,
+    "registrations": 72,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -8669,7 +8528,7 @@
      "max": 4
     },
     "prize": 70000,
-    "registrations": 81,
+    "registrations": 84,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -8764,7 +8623,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 1324,
+    "registrations": 1350,
     "eligibility": [
      "All"
     ],
@@ -8772,7 +8631,7 @@
     "register": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379",
     "page": "https://unstop.com/hackathons/hack-2027-saveetha-university-1823379",
     "tnHint": false,
-    "updatedAt": "2026-12-14T08:44:23+05:30",
+    "updatedAt": "2026-12-26T19:16:04+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1823379",
@@ -8809,7 +8668,7 @@
      "max": 1
     },
     "prize": null,
-    "registrations": 2882,
+    "registrations": 2896,
     "eligibility": [
      "All"
     ],
@@ -8997,7 +8856,7 @@
      "max": 10
     },
     "prize": 290000,
-    "registrations": 273,
+    "registrations": 278,
     "eligibility": [
      "All"
     ],
@@ -9072,7 +8931,7 @@
      "max": 4
     },
     "prize": 300000,
-    "registrations": 1277,
+    "registrations": 1312,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9154,7 +9013,7 @@
      "max": 4
     },
     "prize": 100315000,
-    "registrations": 2520,
+    "registrations": 2595,
     "eligibility": [
      "All"
     ],
@@ -9243,7 +9102,7 @@
      "max": 1
     },
     "prize": 80000,
-    "registrations": 3067,
+    "registrations": 3086,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9292,7 +9151,7 @@
      "max": 4
     },
     "prize": 350000,
-    "registrations": 1323,
+    "registrations": 1422,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9373,7 +9232,7 @@
      "max": 5
     },
     "prize": 510000,
-    "registrations": 2496,
+    "registrations": 2563,
     "eligibility": [
      "All"
     ],
@@ -9462,7 +9321,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 623,
+    "registrations": 636,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9527,7 +9386,7 @@
      "max": 3
     },
     "prize": 1500000,
-    "registrations": 1563,
+    "registrations": 1596,
     "eligibility": [
      "All"
     ],
@@ -9602,7 +9461,7 @@
      "max": 1
     },
     "prize": 30000,
-    "registrations": 2897,
+    "registrations": 2947,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9681,7 +9540,7 @@
      "max": 1
     },
     "prize": 3000,
-    "registrations": 78,
+    "registrations": 81,
     "eligibility": [
      "School Students"
     ],
@@ -9726,7 +9585,7 @@
      "max": 1
     },
     "prize": null,
-    "registrations": 277,
+    "registrations": 289,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9781,7 +9640,7 @@
      "max": 5
     },
     "prize": null,
-    "registrations": 1277,
+    "registrations": 1323,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -9860,7 +9719,7 @@
      "max": 4
     },
     "prize": 1062400,
-    "registrations": 1840,
+    "registrations": 1858,
     "eligibility": [
      "All"
     ],
@@ -10058,7 +9917,7 @@
      "max": 3
     },
     "prize": 50000,
-    "registrations": 55,
+    "registrations": 60,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -10143,7 +10002,7 @@
      "max": 4
     },
     "prize": 200000,
-    "registrations": 2110,
+    "registrations": 2117,
     "eligibility": [
      "All"
     ],
@@ -10232,7 +10091,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 2392,
+    "registrations": 2407,
     "eligibility": [
      "All"
     ],
@@ -10295,67 +10154,6 @@
     }
    },
    {
-    "organiser": "Indian Institute of Technology (IIT), Madras",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": "2027-01-08T18:30:00.000Z",
-    "end": "2027-01-09T18:29:00.000Z",
-    "dates": [
-     {
-      "at": "2026-12-26T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 7872,
-    "eligibility": [
-     "All"
-    ],
-    "rounds": [
-     {
-      "title": "Submission of your Work",
-      "start": "2026-12-09T07:30:00.000Z",
-      "end": "2026-12-26T18:29:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
-    "page": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
-    "tnHint": false,
-    "updatedAt": "2026-12-21T10:43:54+05:30",
-    "missing": false,
-    "source": "unstop",
-    "key": "unstop-1849206",
-    "title": "Road Safety Hackathon 2027",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Submission of your Work",
-         "start_date": "2026-12-09T13:00:00+05:30",
-         "end_date": "2026-12-26T23:59:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
     "organiser": "EY",
     "city": null,
     "state": null,
@@ -10382,7 +10180,7 @@
      "max": 5
     },
     "prize": 500000,
-    "registrations": 52616,
+    "registrations": 54288,
     "eligibility": [
      "Engineering Students",
      "Postgraduate",
@@ -10505,7 +10303,7 @@
      "max": 4
     },
     "prize": 370000,
-    "registrations": 5235,
+    "registrations": 5264,
     "eligibility": [
      "All"
     ],
@@ -10622,7 +10420,7 @@
      "max": 4
     },
     "prize": 1000000,
-    "registrations": 13723,
+    "registrations": 13951,
     "eligibility": [
      "All"
     ],
@@ -10697,7 +10495,7 @@
      "max": 4
     },
     "prize": 600000,
-    "registrations": 7669,
+    "registrations": 7827,
     "eligibility": [
      "All"
     ],
@@ -10716,7 +10514,7 @@
     "register": "https://unstop.com/hackathons/codebuild-20-cobuild-1772164",
     "page": "https://unstop.com/hackathons/codebuild-20-cobuild-1772164",
     "tnHint": false,
-    "updatedAt": "2026-12-25T16:10:48+05:30",
+    "updatedAt": "2026-12-26T16:17:49+05:30",
     "missing": false,
     "source": "unstop",
     "key": "unstop-1772164",
@@ -10772,7 +10570,7 @@
      "max": 3
     },
     "prize": null,
-    "registrations": 5114,
+    "registrations": 5118,
     "eligibility": [],
     "rounds": [
      {
@@ -11183,6 +10981,500 @@
     }
    },
    {
+    "organiser": "Indian Institute of Technology (IIT), Madras",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "hybrid",
+    "kind": "competition",
+    "start": "2027-01-05T02:30:00.000Z",
+    "end": "2027-01-05T08:30:00.000Z",
+    "dates": [
+     {
+      "at": "2026-12-26T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": 30000,
+    "registrations": 1041,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [
+     {
+      "title": "Round 1: AI & Business Aptitude Quiz (Online)",
+      "start": "2026-12-21T18:31:00.000Z",
+      "end": "2026-12-26T18:29:00.000Z"
+     },
+     {
+      "title": "Round 2: Case Study Submission (Online)",
+      "start": "2026-12-27T11:30:00.000Z",
+      "end": "2026-12-31T18:29:00.000Z"
+     },
+     {
+      "title": "Round 3: The Final Pitch (On-campus Final)",
+      "start": "2027-01-05T02:30:00.000Z",
+      "end": "2027-01-05T08:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
+    "page": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
+    "tnHint": false,
+    "updatedAt": "2026-12-24T17:24:56+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1876333",
+    "title": "Hridayam Pulse: AI x Healthcare Case Competition",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round 1: AI & Business Aptitude Quiz (Online)",
+         "start_date": "2026-12-22T00:01:00+05:30",
+         "end_date": "2026-12-26T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 2: Case Study Submission (Online)",
+         "start_date": "2026-12-27T17:00:00+05:30",
+         "end_date": "2026-12-31T23:59:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 3: The Final Pitch (On-campus Final)",
+         "start_date": "2027-01-05T08:00:00+05:30",
+         "end_date": "2027-01-05T14:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Loyola Institute of Business Administration (LIBA), Chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "competition",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2027-02-12T18:30:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 2
+    },
+    "prize": 22000,
+    "registrations": 5,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/competitions/storm-star-the-live-crisis-room-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenna-1843898",
+    "page": "https://unstop.com/competitions/storm-star-the-live-crisis-room-liba-chrysalis-2027-loyola-institute-of-business-administration-liba-chenna-1843898",
+    "tnHint": false,
+    "updatedAt": "2026-12-13T13:09:17+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1843898",
+    "title": "Storm & Star: The Live Crisis Room",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
+    "organiser": "M.Kumarasamy College of Engineering (MKCE), Karur, Tamil Nadu",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "competition",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2026-12-26T14:40:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 1
+    },
+    "prize": null,
+    "registrations": 14,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Medical",
+     "Law",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [],
+    "register": "https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461",
+    "page": "https://unstop.com/quiz/mobile-app-club-powered-by-iste-neural-drift-26-mkumarasamy-college-of-engineering-mkce-karur-tamil-nadu-1828461",
+    "tnHint": false,
+    "updatedAt": "2026-11-26T00:07:24+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1828461",
+    "title": "Mobile App Club Powered By ISTE - Neural Drift '26",
+    "detail": {
+     "payment_services": [],
+     "rounds": []
+    }
+   },
+   {
+    "organiser": "DevHarbour",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-01-03T05:30:00.000Z",
+    "end": "2027-01-03T11:31:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-01T18:30:57.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 1
+    },
+    "prize": 13000,
+    "registrations": 4247,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [
+     {
+      "title": "Registration",
+      "start": "2026-12-12T18:30:00.000Z",
+      "end": "2027-01-01T18:30:00.000Z"
+     },
+     {
+      "title": "Problem Statement Release & Submission",
+      "start": "2027-01-03T05:30:00.000Z",
+      "end": "2027-01-03T11:31:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "page": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "tnHint": false,
+    "updatedAt": "2026-12-26T11:17:07+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1859609",
+    "title": "ASIA Hackathon",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Registration",
+         "start_date": "2026-12-13T00:00:00+05:30",
+         "end_date": "2027-01-02T00:00:00+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Problem Statement Release & Submission",
+         "start_date": "2027-01-03T11:00:00+05:30",
+         "end_date": "2027-01-03T17:01:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "BuildX",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-01-05T04:30:59.000Z",
+    "end": "2027-01-08T04:31:59.000Z",
+    "dates": [
+     {
+      "at": "2026-12-28T04:30:39.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 2875,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Management",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [
+     {
+      "title": "Round - 1 - MeetAndHack Hackathon",
+      "start": "2026-12-29T04:30:54.000Z",
+      "end": "2026-12-30T12:31:54.000Z"
+     },
+     {
+      "title": "Round 2: Functional Product Development",
+      "start": "2026-12-31T04:30:58.000Z",
+      "end": "2027-01-03T04:31:58.000Z"
+     },
+     {
+      "title": "Round 3: Final Product Improvement",
+      "start": "2027-01-05T04:30:59.000Z",
+      "end": "2027-01-08T04:31:59.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
+    "page": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
+    "tnHint": false,
+    "updatedAt": "2026-12-20T14:58:54+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1847820",
+    "title": "MeetAndHack Hackathon",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Round - 1 - MeetAndHack Hackathon",
+         "start_date": "2026-12-29T10:00:54+05:30",
+         "end_date": "2026-12-30T18:01:54+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 2: Functional Product Development",
+         "start_date": "2026-12-31T10:00:58+05:30",
+         "end_date": "2027-01-03T10:01:58+05:30"
+        }
+       ]
+      },
+      {
+       "details": [
+        {
+         "title": "Round 3: Final Product Improvement",
+         "start_date": "2027-01-05T10:00:59+05:30",
+         "end_date": "2027-01-08T10:01:59+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Panimalar Engineering College (PEC), Chennai",
+    "city": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": null,
+    "end": null,
+    "dates": [
+     {
+      "at": "2026-12-26T18:27:22.000Z",
+      "from": "site"
+     },
+     {
+      "at": "2026-12-20T18:29:00.000Z",
+      "from": "text"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 3,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 1305,
+    "eligibility": [
+     "Engineering Students",
+     "Postgraduate",
+     "Undergraduate",
+     "Arts, Commerce, Sciences & Others"
+    ],
+    "rounds": [
+     {
+      "title": "Preliminary Round – DataXScape2.0",
+      "start": "2026-12-26T05:00:00.000Z",
+      "end": "2026-12-26T17:30:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+    "page": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1834806",
+    "tnHint": false,
+    "updatedAt": "2026-12-25T22:50:09+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1834806",
+    "title": "DATAXSCAPE 2.0",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Preliminary Round – DataXScape2.0",
+         "start_date": "2026-12-26T10:30:00+05:30",
+         "end_date": "2026-12-26T23:00:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "organiser": "Indian Institute of Technology (IIT), Madras",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2027-01-08T18:30:00.000Z",
+    "end": "2027-01-09T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2026-12-26T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 7872,
+    "eligibility": [
+     "All"
+    ],
+    "rounds": [
+     {
+      "title": "Submission of your Work",
+      "start": "2026-12-09T07:30:00.000Z",
+      "end": "2026-12-26T18:29:00.000Z"
+     }
+    ],
+    "register": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+    "page": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+    "tnHint": false,
+    "updatedAt": "2026-12-21T10:43:54+05:30",
+    "missing": true,
+    "source": "unstop",
+    "key": "unstop-1849206",
+    "title": "Road Safety Hackathon 2027",
+    "detail": {
+     "payment_services": [],
+     "rounds": [
+      {
+       "details": [
+        {
+         "title": "Submission of your Work",
+         "start_date": "2026-12-09T13:00:00+05:30",
+         "end_date": "2026-12-26T23:59:00+05:30"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
     "organiser": "WeCodeCoders",
     "city": null,
     "state": null,
@@ -11470,129 +11762,6 @@
     }
    },
    {
-    "organiser": "Droidecks",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2026-12-25T18:30:05.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": 200000,
-    "registrations": 2370,
-    "eligibility": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Management"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-    "page": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-    "tnHint": false,
-    "updatedAt": "2026-12-24T23:34:19+05:30",
-    "missing": true,
-    "source": "unstop",
-    "key": "unstop-1786652",
-    "title": "VYTRON'26 Hackathon",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
-    }
-   },
-   {
-    "organiser": "SIEEDS",
-    "city": "Delhi",
-    "state": "Delhi",
-    "mode": "hybrid",
-    "kind": "hackathon",
-    "start": "2027-01-15T02:00:00.000Z",
-    "end": "2027-01-16T14:00:00.000Z",
-    "dates": [
-     {
-      "at": "2026-12-25T18:30:05.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 3042,
-    "eligibility": [
-     "All"
-    ],
-    "rounds": [
-     {
-      "title": "Online Round",
-      "start": "2026-11-25T18:30:00.000Z",
-      "end": "2027-01-20T06:30:00.000Z"
-     },
-     {
-      "title": "Offline Round",
-      "start": "2027-01-15T02:00:00.000Z",
-      "end": "2027-01-16T14:00:00.000Z"
-     }
-    ],
-    "register": "https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867",
-    "page": "https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867",
-    "tnHint": false,
-    "updatedAt": "2026-12-25T18:41:13+05:30",
-    "missing": true,
-    "source": "unstop",
-    "key": "unstop-1826867",
-    "title": "UNIVION: CHRONOS DE NOVO",
-    "detail": {
-     "payment_services": [],
-     "rounds": [
-      {
-       "details": [
-        {
-         "title": "Online Round",
-         "start_date": "2026-11-26T00:00:00+05:30",
-         "end_date": "2027-01-20T12:00:00+05:30"
-        }
-       ]
-      },
-      {
-       "details": [
-        {
-         "title": "Offline Round",
-         "start_date": "2027-01-15T07:30:00+05:30",
-         "end_date": "2027-01-16T19:30:00+05:30"
-        }
-       ]
-      }
-     ]
-    }
-   },
-   {
     "organiser": "Indian Institute of Technology (IIT), Madras",
     "city": "Chennai",
     "state": "Tamil Nadu",
@@ -11666,56 +11835,11 @@
       }
      ]
     }
-   },
-   {
-    "organiser": "EduLinkUp",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "hackathon",
-    "start": null,
-    "end": null,
-    "dates": [
-     {
-      "at": "2026-12-25T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 1
-    },
-    "prize": null,
-    "registrations": 32032,
-    "eligibility": [
-     "All"
-    ],
-    "rounds": [],
-    "register": "https://unstop.com/hackathons/elubuild-edulinkup-1811493",
-    "page": "https://unstop.com/hackathons/elubuild-edulinkup-1811493",
-    "tnHint": false,
-    "updatedAt": "2026-11-29T17:42:30+05:30",
-    "missing": true,
-    "source": "unstop",
-    "key": "unstop-1811493",
-    "title": "ELU Build",
-    "detail": {
-     "payment_services": [],
-     "rounds": []
-    }
    }
   ]
  },
  "knowafest": {
-  "lastGood": "2026-12-26T05:53:25.582Z",
+  "lastGood": "2026-12-27T05:45:58.528Z",
   "listings": [
    {
     "organiser": "Sri Venkateswara College of Engineering Sriperumbudur",
@@ -11798,45 +11922,6 @@
     "source": "knowafest",
     "key": "knowafest-cyberhunt-2026",
     "title": "💻CYBERHUNT 2026"
-   },
-   {
-    "organiser": "Sri Venkateswara College of Engineering Sriperumbudur",
-    "city": null,
-    "state": null,
-    "mode": "online",
-    "kind": "competition",
-    "start": "2026-12-27T04:30:00.000Z",
-    "end": "2026-12-27T12:30:00.000Z",
-    "dates": [
-     {
-      "at": "2026-12-24T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": true,
-     "markedFree": false
-    },
-    "team": {
-     "min": null,
-     "max": null
-    },
-    "prize": null,
-    "registrations": null,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://docs.google.com/forms/d/e/1FAIpQLSdkuaxeZiaFCaG68V1zzFQVfwF2VVuZw7cQVwBIaDJG1SgMeQ/viewform?pli=1",
-    "page": "https://www.knowafest.com/event/dsa-challenge-2026",
-    "tnHint": true,
-    "updatedAt": null,
-    "missing": false,
-    "source": "knowafest",
-    "key": "knowafest-dsa-challenge-2026",
-    "title": "DSA CHALLENGE 2026"
    },
    {
     "organiser": "S. A. Engineering College",
@@ -13386,6 +13471,45 @@
     "title": "A Six Hours Hackathon 2027"
    },
    {
+    "organiser": "Sri Venkateswara College of Engineering Sriperumbudur",
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "competition",
+    "start": "2026-12-27T04:30:00.000Z",
+    "end": "2026-12-27T12:30:00.000Z",
+    "dates": [
+     {
+      "at": "2026-12-24T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": true,
+     "markedFree": false
+    },
+    "team": {
+     "min": null,
+     "max": null
+    },
+    "prize": null,
+    "registrations": null,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://docs.google.com/forms/d/e/1FAIpQLSdkuaxeZiaFCaG68V1zzFQVfwF2VVuZw7cQVwBIaDJG1SgMeQ/viewform?pli=1",
+    "page": "https://www.knowafest.com/event/dsa-challenge-2026",
+    "tnHint": true,
+    "updatedAt": null,
+    "missing": true,
+    "source": "knowafest",
+    "key": "knowafest-dsa-challenge-2026",
+    "title": "DSA CHALLENGE 2026"
+   },
+   {
     "organiser": "SRM Institute of Science and Technology Ramapuram Campus",
     "city": "Chennai",
     "state": "Tamil Nadu",
@@ -13435,7 +13559,7 @@
   ]
  },
  "devfolio": {
-  "lastGood": "2026-12-26T05:53:25.582Z",
+  "lastGood": "2026-12-27T05:45:58.528Z",
   "listings": [
    {
     "organiser": null,
@@ -13468,7 +13592,7 @@
      "max": 5
     },
     "prize": null,
-    "registrations": 2110,
+    "registrations": 2308,
     "eligibility": [],
     "rounds": [],
     "register": "https://hacksprint-3.devfolio.co/",
@@ -13507,7 +13631,7 @@
      "max": 5
     },
     "prize": null,
-    "registrations": 299,
+    "registrations": 374,
     "eligibility": [],
     "rounds": [],
     "register": "https://hack-mas.devfolio.co/",
@@ -13546,7 +13670,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 2126,
+    "registrations": 2293,
     "eligibility": [],
     "rounds": [],
     "register": "https://innerve-11.devfolio.co/",
@@ -13585,7 +13709,7 @@
      "max": 1
     },
     "prize": null,
-    "registrations": 1480,
+    "registrations": 1584,
     "eligibility": [],
     "rounds": [],
     "register": "https://woc6.devfolio.co/",
@@ -13628,7 +13752,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 953,
+    "registrations": 1036,
     "eligibility": [],
     "rounds": [],
     "register": "https://techacks05.devfolio.co/",
@@ -13667,7 +13791,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 1165,
+    "registrations": 1202,
     "eligibility": [],
     "rounds": [],
     "register": "https://goa-buildathon.devfolio.co/",
@@ -13706,7 +13830,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 1141,
+    "registrations": 1151,
     "eligibility": [],
     "rounds": [],
     "register": "https://hack-with-gdg-s4.devfolio.co/",
@@ -13745,7 +13869,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 604,
+    "registrations": 621,
     "eligibility": [],
     "rounds": [],
     "register": "https://hack-nexus.devfolio.co/",
@@ -13784,7 +13908,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 904,
+    "registrations": 927,
     "eligibility": [],
     "rounds": [],
     "register": "https://hack-1736.devfolio.co/",
@@ -13795,6 +13919,45 @@
     "source": "devfolio",
     "key": "devfolio-hack-1736",
     "title": "HACK 6.0"
+   },
+   {
+    "organiser": null,
+    "city": null,
+    "state": null,
+    "mode": "online",
+    "kind": "hackathon",
+    "start": "2026-12-24T18:30:00.000Z",
+    "end": "2027-01-03T18:29:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-03T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 3,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://uec-buildfest.devfolio.co/",
+    "page": "https://uec-buildfest.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": false,
+    "source": "devfolio",
+    "key": "devfolio-uec-buildfest",
+    "title": "UEC BuildFest Hackathon 2027"
    },
    {
     "organiser": null,
@@ -13823,7 +13986,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 76,
+    "registrations": 80,
     "eligibility": [],
     "rounds": [],
     "register": "https://startup-sengal-2026.devfolio.co/",
@@ -13862,7 +14025,7 @@
      "max": 3
     },
     "prize": null,
-    "registrations": 0,
+    "registrations": 4,
     "eligibility": [],
     "rounds": [],
     "register": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
@@ -13901,7 +14064,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 1006,
+    "registrations": 1065,
     "eligibility": [],
     "rounds": [],
     "register": "https://makeathon-9.devfolio.co/",
@@ -13940,7 +14103,7 @@
      "max": 2
     },
     "prize": null,
-    "registrations": 12,
+    "registrations": 13,
     "eligibility": [],
     "rounds": [],
     "register": "https://flat-hack.devfolio.co/",
@@ -13979,7 +14142,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 176,
+    "registrations": 189,
     "eligibility": [],
     "rounds": [],
     "register": "https://skyvex.devfolio.co/",
@@ -13990,45 +14153,6 @@
     "source": "devfolio",
     "key": "devfolio-skyvex",
     "title": "SKYVEX'27"
-   },
-   {
-    "organiser": null,
-    "city": "Hamirpur",
-    "state": "Himachal Pradesh",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-01-16T05:30:00.000Z",
-    "end": "2027-01-17T05:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-10T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 156,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://peakhacks-2027.devfolio.co/",
-    "page": "https://peakhacks-2027.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-peakhacks-2027",
-    "title": "PeakHacks 2027"
    },
    {
     "organiser": null,
@@ -14057,7 +14181,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 863,
+    "registrations": 870,
     "eligibility": [],
     "rounds": [],
     "register": "https://haxfinity.devfolio.co/",
@@ -14071,54 +14195,15 @@
    },
    {
     "organiser": null,
-    "city": "Vidisha",
-    "state": "Madhya Pradesh",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-01-24T04:30:00.000Z",
-    "end": "2027-01-24T11:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-15T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 16,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://devnexus-3.devfolio.co/",
-    "page": "https://devnexus-3.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-devnexus-3",
-    "title": "DevNexus Vidisha"
-   },
-   {
-    "organiser": null,
     "city": "Hamirpur",
     "state": "Himachal Pradesh",
     "mode": "offline",
     "kind": "hackathon",
-    "start": "2027-03-05T06:30:00.000Z",
-    "end": "2027-03-07T07:00:00.000Z",
+    "start": "2027-01-16T05:30:00.000Z",
+    "end": "2027-01-17T05:30:00.000Z",
     "dates": [
      {
-      "at": "2027-01-15T18:29:00.000Z",
+      "at": "2027-01-10T18:29:00.000Z",
       "from": "site"
      }
     ],
@@ -14135,56 +14220,17 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 79,
+    "registrations": 168,
     "eligibility": [],
     "rounds": [],
-    "register": "https://electrothon-9.devfolio.co/",
-    "page": "https://electrothon-9.devfolio.co/",
+    "register": "https://peakhacks-2027.devfolio.co/",
+    "page": "https://peakhacks-2027.devfolio.co/",
     "tnHint": false,
     "updatedAt": null,
     "missing": false,
     "source": "devfolio",
-    "key": "devfolio-electrothon-9",
-    "title": "Electrothon 9.0"
-   },
-   {
-    "organiser": null,
-    "city": "Kalyani",
-    "state": "West Bengal",
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-02-05T03:30:00.000Z",
-    "end": "2027-02-06T11:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-15T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 2,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 1146,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://convergence2027.devfolio.co/",
-    "page": "https://convergence2027.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-convergence2027",
-    "title": "Convergence-1.0"
+    "key": "devfolio-peakhacks-2027",
+    "title": "PeakHacks 2027"
    },
    {
     "organiser": null,
@@ -14213,7 +14259,7 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 368,
+    "registrations": 385,
     "eligibility": [],
     "rounds": [],
     "register": "https://doubleslash5.devfolio.co/",
@@ -14227,15 +14273,15 @@
    },
    {
     "organiser": null,
-    "city": "Kolkata",
+    "city": "Kalyani",
     "state": "West Bengal",
     "mode": "offline",
     "kind": "hackathon",
-    "start": "2027-03-27T03:30:00.000Z",
-    "end": "2027-03-28T03:30:00.000Z",
+    "start": "2027-02-05T03:30:00.000Z",
+    "end": "2027-02-06T11:30:00.000Z",
     "dates": [
      {
-      "at": "2027-03-01T03:30:00.000Z",
+      "at": "2027-01-15T18:29:00.000Z",
       "from": "site"
      }
     ],
@@ -14252,17 +14298,56 @@
      "max": 4
     },
     "prize": null,
-    "registrations": 0,
+    "registrations": 1200,
     "eligibility": [],
     "rounds": [],
-    "register": "https://hacktonix-27.devfolio.co/",
-    "page": "https://hacktonix-27.devfolio.co/",
+    "register": "https://convergence2027.devfolio.co/",
+    "page": "https://convergence2027.devfolio.co/",
     "tnHint": false,
     "updatedAt": null,
     "missing": false,
     "source": "devfolio",
-    "key": "devfolio-hacktonix-27",
-    "title": "Hacktonix '27"
+    "key": "devfolio-convergence2027",
+    "title": "Convergence-1.0"
+   },
+   {
+    "organiser": null,
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-02-13T02:30:00.000Z",
+    "end": "2027-02-14T00:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-15T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 637,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://minefesto2k27.devfolio.co/",
+    "page": "https://minefesto2k27.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": false,
+    "source": "devfolio",
+    "key": "devfolio-minefesto2k27",
+    "title": "Minefesto 2K27"
    },
    {
     "organiser": null,
@@ -14302,45 +14387,6 @@
     "source": "devfolio",
     "key": "devfolio-eclipse",
     "title": "ECLIPSE 7.0"
-   },
-   {
-    "organiser": null,
-    "city": null,
-    "state": null,
-    "mode": "offline",
-    "kind": "hackathon",
-    "start": "2027-02-13T11:30:00.000Z",
-    "end": "2027-02-14T11:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-15T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 3,
-     "max": 6
-    },
-    "prize": null,
-    "registrations": 0,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://coderave-2.devfolio.co/",
-    "page": "https://coderave-2.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": false,
-    "source": "devfolio",
-    "key": "devfolio-coderave-2",
-    "title": "CODERAVE 2.0"
    },
    {
     "organiser": null,
@@ -14387,45 +14433,6 @@
     "state": "West Bengal",
     "mode": "offline",
     "kind": "hackathon",
-    "start": "2027-02-13T02:30:00.000Z",
-    "end": "2027-02-14T00:30:00.000Z",
-    "dates": [
-     {
-      "at": "2027-01-15T18:29:00.000Z",
-      "from": "site"
-     }
-    ],
-    "payDate": null,
-    "fee": {
-     "min": null,
-     "max": null,
-     "unit": null,
-     "free": null,
-     "markedFree": false
-    },
-    "team": {
-     "min": 1,
-     "max": 4
-    },
-    "prize": null,
-    "registrations": 606,
-    "eligibility": [],
-    "rounds": [],
-    "register": "https://minefesto2k27.devfolio.co/",
-    "page": "https://minefesto2k27.devfolio.co/",
-    "tnHint": false,
-    "updatedAt": null,
-    "missing": true,
-    "source": "devfolio",
-    "key": "devfolio-minefesto2k27",
-    "title": "Minefesto 2K27"
-   },
-   {
-    "organiser": null,
-    "city": "Kolkata",
-    "state": "West Bengal",
-    "mode": "offline",
-    "kind": "hackathon",
     "start": "2027-03-27T05:30:00.000Z",
     "end": "2027-03-28T10:30:00.000Z",
     "dates": [
@@ -14454,7 +14461,7 @@
     "page": "https://educathon.devfolio.co/",
     "tnHint": false,
     "updatedAt": null,
-    "missing": true,
+    "missing": false,
     "source": "devfolio",
     "key": "devfolio-educathon",
     "title": "EDUC-A-THON '27"
@@ -14493,10 +14500,166 @@
     "page": "https://susegad-sprint-1.devfolio.co/",
     "tnHint": false,
     "updatedAt": null,
-    "missing": true,
+    "missing": false,
     "source": "devfolio",
     "key": "devfolio-susegad-sprint-1",
     "title": "Susegad Sprint 2027"
+   },
+   {
+    "organiser": null,
+    "city": "Vidisha",
+    "state": "Madhya Pradesh",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-01-24T04:30:00.000Z",
+    "end": "2027-01-24T11:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-15T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 1,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 16,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://devnexus-3.devfolio.co/",
+    "page": "https://devnexus-3.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-devnexus-3",
+    "title": "DevNexus Vidisha"
+   },
+   {
+    "organiser": null,
+    "city": "Hamirpur",
+    "state": "Himachal Pradesh",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-03-05T06:30:00.000Z",
+    "end": "2027-03-07T07:00:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-15T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 79,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://electrothon-9.devfolio.co/",
+    "page": "https://electrothon-9.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-electrothon-9",
+    "title": "Electrothon 9.0"
+   },
+   {
+    "organiser": null,
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-03-27T03:30:00.000Z",
+    "end": "2027-03-28T03:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-03-01T03:30:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 2,
+     "max": 4
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://hacktonix-27.devfolio.co/",
+    "page": "https://hacktonix-27.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-hacktonix-27",
+    "title": "Hacktonix '27"
+   },
+   {
+    "organiser": null,
+    "city": null,
+    "state": null,
+    "mode": "offline",
+    "kind": "hackathon",
+    "start": "2027-02-13T11:30:00.000Z",
+    "end": "2027-02-14T11:30:00.000Z",
+    "dates": [
+     {
+      "at": "2027-01-15T18:29:00.000Z",
+      "from": "site"
+     }
+    ],
+    "payDate": null,
+    "fee": {
+     "min": null,
+     "max": null,
+     "unit": null,
+     "free": null,
+     "markedFree": false
+    },
+    "team": {
+     "min": 3,
+     "max": 6
+    },
+    "prize": null,
+    "registrations": 0,
+    "eligibility": [],
+    "rounds": [],
+    "register": "https://coderave-2.devfolio.co/",
+    "page": "https://coderave-2.devfolio.co/",
+    "tnHint": false,
+    "updatedAt": null,
+    "missing": true,
+    "source": "devfolio",
+    "key": "devfolio-coderave-2",
+    "title": "CODERAVE 2.0"
    }
   ]
  }
