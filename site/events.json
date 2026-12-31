@@ -1,87 +1,26 @@
 {
- "generatedAt": "2026-12-30T06:27:51.372Z",
+ "generatedAt": "2026-12-31T06:22:34.814Z",
  "sources": {
   "unstop": {
    "ok": true,
-   "lastGood": "2026-12-30T06:27:51.372Z",
-   "count": 141,
+   "lastGood": "2026-12-31T06:22:34.814Z",
+   "count": 135,
    "error": null
   },
   "knowafest": {
    "ok": true,
-   "lastGood": "2026-12-30T06:27:51.372Z",
-   "count": 41,
+   "lastGood": "2026-12-31T06:22:34.814Z",
+   "count": 50,
    "error": null
   },
   "devfolio": {
    "ok": true,
-   "lastGood": "2026-12-30T06:27:51.372Z",
+   "lastGood": "2026-12-31T06:22:34.814Z",
    "count": 24,
    "error": null
   }
  },
  "events": [
-  {
-   "id": "knowafest-harmonia-2027",
-   "keys": [
-    "knowafest-harmonia-2027"
-   ],
-   "title": "Harmonia 2027",
-   "organiser": "Rajalakshmi Institute of Technology",
-   "city": "Chennai",
-   "state": "Tamil Nadu",
-   "inTN": true,
-   "mode": "offline",
-   "kind": "hackathon",
-   "start": "2027-02-03T03:30:00.000Z",
-   "end": "2027-02-04T12:30:00.000Z",
-   "deadline": {
-    "at": "2026-01-20T18:29:00.000Z",
-    "day": "2026-01-20",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "knowafest",
-     "from": "site",
-     "at": "2026-01-20T18:29:00.000Z",
-     "day": "2026-01-20"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": {
-    "at": "2026-01-20T18:29:00.000Z",
-    "day": "2026-01-20",
-    "label": "assumed"
-   },
-   "fee": {
-    "min": 150,
-    "max": 150,
-    "unit": "person",
-    "free": false
-   },
-   "feeNote": null,
-   "team": {
-    "min": 1,
-    "max": 4
-   },
-   "prize": null,
-   "registrations": null,
-   "eligibility": [],
-   "rounds": [],
-   "links": [
-    {
-     "source": "knowafest",
-     "register": "https://www.knowafest.com/event/harmonia-2027",
-     "page": "https://www.knowafest.com/event/harmonia-2027"
-    }
-   ],
-   "status": "closed",
-   "notListedOn": [],
-   "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
   {
    "id": "unstop-1834806",
    "keys": [
@@ -143,74 +82,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
-  {
-   "id": "knowafest-national-hackathon-on-innovation-to-enterprisenhi2e-2026",
-   "keys": [
-    "knowafest-national-hackathon-on-innovation-to-enterprisenhi2e-2026"
-   ],
-   "title": "CSIR Sponsored National Hackathon on Innovation to Enterprise(NHI2E)-2026",
-   "organiser": "Erode Sengunthar Engineering College",
-   "city": "Erode",
-   "state": "Tamil Nadu",
-   "inTN": true,
-   "mode": "offline",
-   "kind": "hackathon",
-   "start": "2026-12-28T04:30:00.000Z",
-   "end": "2026-12-29T11:00:00.000Z",
-   "deadline": {
-    "at": "2026-12-20T18:29:00.000Z",
-    "day": "2026-12-20",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "knowafest",
-     "from": "site",
-     "at": "2026-12-20T18:29:00.000Z",
-     "day": "2026-12-20"
-    },
-    {
-     "source": "knowafest",
-     "from": "text",
-     "at": "2026-12-20T18:29:00.000Z",
-     "day": "2026-12-20"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": {
-    "at": "2026-12-20T18:29:00.000Z",
-    "day": "2026-12-20",
-    "label": "assumed"
-   },
-   "fee": {
-    "min": 200,
-    "max": 200,
-    "unit": "team",
-    "free": false
-   },
-   "feeNote": null,
-   "team": {
-    "min": null,
-    "max": null
-   },
-   "prize": null,
-   "registrations": null,
-   "eligibility": [],
-   "rounds": [],
-   "links": [
-    {
-     "source": "knowafest",
-     "register": "https://www.knowafest.com/event/national-hackathon-on-innovation-to-enterprisenhi2e-2026",
-     "page": "https://www.knowafest.com/event/national-hackathon-on-innovation-to-enterprisenhi2e-2026"
-    }
-   ],
-   "status": "closed",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -269,7 +141,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -368,74 +240,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
-  {
-   "id": "knowafest-dance-pannunga-boss-2k26",
-   "keys": [
-    "knowafest-dance-pannunga-boss-2k26"
-   ],
-   "title": "Dance Pannunga Boss – 2K26",
-   "organiser": "Erode Sengunthar Engineering College",
-   "city": "Erode",
-   "state": "Tamil Nadu",
-   "inTN": true,
-   "mode": "offline",
-   "kind": "competition",
-   "start": "2026-12-29T03:30:00.000Z",
-   "end": "2026-12-29T11:30:00.000Z",
-   "deadline": {
-    "at": "2026-12-25T18:29:00.000Z",
-    "day": "2026-12-25",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "knowafest",
-     "from": "site",
-     "at": "2026-12-25T18:29:00.000Z",
-     "day": "2026-12-25"
-    },
-    {
-     "source": "knowafest",
-     "from": "text",
-     "at": "2026-12-25T18:29:00.000Z",
-     "day": "2026-12-25"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": {
-    "at": "2026-12-25T18:29:00.000Z",
-    "day": "2026-12-25",
-    "label": "assumed"
-   },
-   "fee": {
-    "min": 300,
-    "max": 500,
-    "unit": "person",
-    "free": false
-   },
-   "feeNote": null,
-   "team": {
-    "min": null,
-    "max": null
-   },
-   "prize": null,
-   "registrations": null,
-   "eligibility": [],
-   "rounds": [],
-   "links": [
-    {
-     "source": "knowafest",
-     "register": "https://www.knowafest.com/event/dance-pannunga-boss-2k26",
-     "page": "https://www.knowafest.com/event/dance-pannunga-boss-2k26"
-    }
-   ],
-   "status": "closed",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -514,7 +319,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -595,7 +400,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -660,7 +465,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -730,7 +535,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -815,7 +620,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-25T20:09:55.289Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -895,7 +700,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -975,7 +780,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1054,7 +859,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1132,7 +937,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1202,7 +1007,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-27T05:45:58.528Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1269,7 +1074,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1348,8 +1153,96 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
+  },
+  {
+   "id": "unstop-1778597",
+   "keys": [
+    "unstop-1778597"
+   ],
+   "title": "Hacksprint 3.0",
+   "organiser": "Karpagam Academy of Higher Education",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "hybrid",
+   "kind": "hackathon",
+   "start": "2027-02-05T02:30:00.000Z",
+   "end": "2027-02-06T14:30:00.000Z",
+   "deadline": {
+    "at": "2026-12-28T18:29:05.000Z",
+    "day": "2026-12-28",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "text",
+     "at": "2026-12-28T18:29:00.000Z",
+     "day": "2026-12-28"
+    },
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2026-12-28T18:29:05.000Z",
+     "day": "2026-12-28"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 5
+   },
+   "prize": null,
+   "registrations": 1365,
+   "eligibility": [
+    "Engineering Students",
+    "Postgraduate",
+    "Undergraduate",
+    "Management",
+    "Arts, Commerce, Sciences & Others"
+   ],
+   "rounds": [
+    {
+     "title": "Idea Submission",
+     "start": "2026-11-07T18:30:00.000Z",
+     "end": "2026-12-28T18:29:00.000Z"
+    },
+    {
+     "title": "Offline Round",
+     "start": "2027-02-05T02:30:00.000Z",
+     "end": "2027-02-06T14:30:00.000Z"
+    }
+   ],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/hackathons/hacksprint-30-karpagam-academy-of-higher-education-1778597",
+     "page": "https://unstop.com/hackathons/hacksprint-30-karpagam-academy-of-higher-education-1778597"
+    }
+   ],
+   "status": "closed",
+   "notListedOn": [],
+   "firstSeen": null,
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": [
+    {
+     "at": "2026-12-29T07:07:55.280Z",
+     "field": "deadline",
+     "source": "devfolio",
+     "from": "2026-12-28T18:29:00.000Z",
+     "to": "2026-12-29T18:29:00.000Z"
+    }
+   ]
   },
   {
    "id": "unstop-1881184",
@@ -1415,178 +1308,7 @@
    "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
-  {
-   "id": "unstop-1778597",
-   "keys": [
-    "unstop-1778597",
-    "devfolio-hacksprint-3"
-   ],
-   "title": "Hacksprint 3.0",
-   "organiser": "Karpagam Academy of Higher Education",
-   "city": "Coimbatore",
-   "state": "Tamil Nadu",
-   "inTN": true,
-   "mode": "hybrid",
-   "kind": "hackathon",
-   "start": "2026-12-28T17:30:00.000Z",
-   "end": "2026-12-29T18:29:00.000Z",
-   "deadline": {
-    "at": "2026-12-29T18:29:00.000Z",
-    "day": "2026-12-29",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "unstop",
-     "from": "text",
-     "at": "2026-12-28T18:29:00.000Z",
-     "day": "2026-12-28"
-    },
-    {
-     "source": "devfolio",
-     "from": "text",
-     "at": "2026-12-28T18:29:00.000Z",
-     "day": "2026-12-28"
-    },
-    {
-     "source": "unstop",
-     "from": "site",
-     "at": "2026-12-28T18:29:05.000Z",
-     "day": "2026-12-28"
-    },
-    {
-     "source": "devfolio",
-     "from": "site",
-     "at": "2026-12-29T18:29:00.000Z",
-     "day": "2026-12-29"
-    }
-   ],
-   "datesDiffer": true,
-   "payBy": null,
-   "fee": {
-    "min": null,
-    "max": null,
-    "unit": null,
-    "free": true
-   },
-   "feeNote": null,
-   "team": {
-    "min": 2,
-    "max": 5
-   },
-   "prize": null,
-   "registrations": 3266,
-   "eligibility": [
-    "Engineering Students",
-    "Postgraduate",
-    "Undergraduate",
-    "Management",
-    "Arts, Commerce, Sciences & Others"
-   ],
-   "rounds": [
-    {
-     "title": "Idea Submission",
-     "start": "2026-11-07T18:30:00.000Z",
-     "end": "2026-12-28T18:29:00.000Z"
-    },
-    {
-     "title": "Offline Round",
-     "start": "2027-02-05T02:30:00.000Z",
-     "end": "2027-02-06T14:30:00.000Z"
-    }
-   ],
-   "links": [
-    {
-     "source": "unstop",
-     "register": "https://unstop.com/hackathons/hacksprint-30-karpagam-academy-of-higher-education-1778597",
-     "page": "https://unstop.com/hackathons/hacksprint-30-karpagam-academy-of-higher-education-1778597"
-    },
-    {
-     "source": "devfolio",
-     "register": "https://hacksprint-3.devfolio.co/",
-     "page": "https://hacksprint-3.devfolio.co/"
-    }
-   ],
-   "status": "closed",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": [
-    {
-     "at": "2026-12-29T07:07:55.280Z",
-     "field": "deadline",
-     "source": "devfolio",
-     "from": "2026-12-28T18:29:00.000Z",
-     "to": "2026-12-29T18:29:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "unstop-1774878",
-   "keys": [
-    "unstop-1774878"
-   ],
-   "title": "SHAASTRA INTURN 2027",
-   "organiser": "Indian Institute of Technology (IIT), Chennai",
-   "city": "Chennai",
-   "state": "Tamil Nadu",
-   "inTN": true,
-   "mode": "hybrid",
-   "kind": "competition",
-   "start": null,
-   "end": null,
-   "deadline": {
-    "at": "2026-12-29T18:30:00.000Z",
-    "day": "2026-12-29",
-    "midnight": true
-   },
-   "allDates": [
-    {
-     "source": "unstop",
-     "from": "site",
-     "at": "2026-12-29T18:30:00.000Z",
-     "day": "2026-12-29"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": null,
-   "fee": {
-    "min": null,
-    "max": null,
-    "unit": null,
-    "free": true
-   },
-   "feeNote": null,
-   "team": {
-    "min": 1,
-    "max": 1
-   },
-   "prize": null,
-   "registrations": 326,
-   "eligibility": [
-    "Engineering Students",
-    "Postgraduate",
-    "Undergraduate",
-    "Management",
-    "Medical",
-    "Law",
-    "Arts, Commerce, Sciences & Others"
-   ],
-   "rounds": [],
-   "links": [
-    {
-     "source": "unstop",
-     "register": "https://unstop.com/quiz/shaastra-inturn-2027-indian-institute-of-technology-iit-chennai-1774878",
-     "page": "https://unstop.com/quiz/shaastra-inturn-2027-indian-institute-of-technology-iit-chennai-1774878"
-    }
-   ],
-   "status": "closed",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1658,10 +1380,10 @@
      "page": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-27T05:45:58.528Z",
@@ -1685,85 +1407,6 @@
      "to": "2026-12-30T14:30:00.000Z"
     }
    ]
-  },
-  {
-   "id": "unstop-1874225",
-   "keys": [
-    "unstop-1874225"
-   ],
-   "title": "FinFUSION - The Finance Challenge | GLIM Chennai x IIT Madras",
-   "organiser": "Great Lakes Institute of Management (GLIM), Chennai",
-   "city": null,
-   "state": null,
-   "inTN": true,
-   "mode": "online",
-   "kind": "competition",
-   "start": "2026-12-31T04:30:00.000Z",
-   "end": "2027-01-05T18:29:00.000Z",
-   "deadline": {
-    "at": "2026-12-30T18:29:00.000Z",
-    "day": "2026-12-30",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "unstop",
-     "from": "site",
-     "at": "2026-12-30T18:29:00.000Z",
-     "day": "2026-12-30"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": null,
-   "fee": {
-    "min": null,
-    "max": null,
-    "unit": null,
-    "free": true
-   },
-   "feeNote": null,
-   "team": {
-    "min": 2,
-    "max": 4
-   },
-   "prize": 20000,
-   "registrations": 311,
-   "eligibility": [
-    "Engineering Students",
-    "Postgraduate",
-    "Undergraduate",
-    "Management",
-    "Arts, Commerce, Sciences & Others"
-   ],
-   "rounds": [
-    {
-     "title": "The Finance Quiz",
-     "start": "2026-12-20T04:30:00.000Z",
-     "end": "2026-12-30T18:29:00.000Z"
-    },
-    {
-     "title": "Case Submission",
-     "start": "2026-12-31T04:30:00.000Z",
-     "end": "2027-01-05T18:29:00.000Z"
-    },
-    {
-     "title": "Final Round - Campus Presentation",
-     "start": "2026-12-24T04:30:00.000Z",
-     "end": "2027-01-24T10:30:00.000Z"
-    }
-   ],
-   "links": [
-    {
-     "source": "unstop",
-     "register": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
-     "page": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225"
-    }
-   ],
-   "status": "open",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
   },
   {
    "id": "unstop-1838869",
@@ -1834,10 +1477,10 @@
      "page": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -1895,67 +1538,10 @@
      "page": "https://www.knowafest.com/event/agentverse-2026-the-final-build"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
-  {
-   "id": "devfolio-innerve-11",
-   "keys": [
-    "devfolio-innerve-11"
-   ],
-   "title": "Innerve 11.0",
-   "organiser": null,
-   "city": "Pune",
-   "state": "Maharashtra",
-   "inTN": false,
-   "mode": "offline",
-   "kind": "hackathon",
-   "start": "2027-01-29T04:30:00.000Z",
-   "end": "2027-01-30T04:30:00.000Z",
-   "deadline": {
-    "at": "2026-12-30T18:29:00.000Z",
-    "day": "2026-12-30",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "devfolio",
-     "from": "site",
-     "at": "2026-12-30T18:29:00.000Z",
-     "day": "2026-12-30"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": null,
-   "fee": {
-    "min": null,
-    "max": null,
-    "unit": null,
-    "free": null
-   },
-   "feeNote": null,
-   "team": {
-    "min": 2,
-    "max": 4
-   },
-   "prize": null,
-   "registrations": 3124,
-   "eligibility": [],
-   "rounds": [],
-   "links": [
-    {
-     "source": "devfolio",
-     "register": "https://innerve-11.devfolio.co/",
-     "page": "https://innerve-11.devfolio.co/"
-    }
-   ],
-   "status": "open",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2023,10 +1609,10 @@
      "page": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2094,10 +1680,10 @@
      "page": "https://unstop.com/competitions/ideathon-2026-competition-national-institute-of-securities-markets-nism-1828032"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2164,10 +1750,10 @@
      "page": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2248,10 +1834,10 @@
      "page": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": "2026-12-30T06:27:51.372Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2323,10 +1909,10 @@
      "page": "https://unstop.com/hackathons/hack-uttar-pradesh-2026-riwa-creatives-1817499"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2398,104 +1984,11 @@
      "page": "https://unstop.com/hackathons/lighthouse-hackathon-chandigarh-university-cu-ajitgarh-punjab-1809486"
     }
    ],
-   "status": "open",
-   "notListedOn": [
-    "unstop"
-   ],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
-  {
-   "id": "unstop-1786652",
-   "keys": [
-    "unstop-1786652"
-   ],
-   "title": "VYTRON'26 Hackathon",
-   "organiser": "Droidecks",
-   "city": null,
-   "state": null,
-   "inTN": false,
-   "mode": "online",
-   "kind": "hackathon",
-   "start": null,
-   "end": null,
-   "deadline": {
-    "at": "2026-12-30T18:30:05.000Z",
-    "day": "2026-12-30",
-    "midnight": true
-   },
-   "allDates": [
-    {
-     "source": "unstop",
-     "from": "site",
-     "at": "2026-12-30T18:30:05.000Z",
-     "day": "2026-12-30"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": null,
-   "fee": {
-    "min": null,
-    "max": null,
-    "unit": null,
-    "free": true
-   },
-   "feeNote": null,
-   "team": {
-    "min": 2,
-    "max": 4
-   },
-   "prize": 200000,
-   "registrations": 2472,
-   "eligibility": [
-    "Engineering Students",
-    "Postgraduate",
-    "Undergraduate",
-    "Management"
-   ],
-   "rounds": [],
-   "links": [
-    {
-     "source": "unstop",
-     "register": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-     "page": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652"
-    }
-   ],
-   "status": "open",
+   "status": "closed",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": [
-    {
-     "at": "2026-12-27T05:45:58.528Z",
-     "field": "deadline",
-     "source": "unstop",
-     "from": "2026-12-25T18:30:05.000Z",
-     "to": "2026-12-27T18:30:05.000Z"
-    },
-    {
-     "at": "2026-12-28T06:33:58.273Z",
-     "field": "deadline",
-     "source": "unstop",
-     "from": "2026-12-27T18:30:05.000Z",
-     "to": "2026-12-28T18:30:05.000Z"
-    },
-    {
-     "at": "2026-12-29T07:07:55.280Z",
-     "field": "deadline",
-     "source": "unstop",
-     "from": "2026-12-28T18:30:05.000Z",
-     "to": "2026-12-29T18:30:05.000Z"
-    },
-    {
-     "at": "2026-12-30T06:27:51.372Z",
-     "field": "deadline",
-     "source": "unstop",
-     "from": "2026-12-29T18:30:05.000Z",
-     "to": "2026-12-30T18:30:05.000Z"
-    }
-   ]
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
   },
   {
    "id": "unstop-1789849",
@@ -2545,7 +2038,7 @@
     "max": 4
    },
    "prize": 1000000,
-   "registrations": 14791,
+   "registrations": 15306,
    "eligibility": [
     "All"
    ],
@@ -2576,7 +2069,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2626,7 +2119,7 @@
     "max": 1
    },
    "prize": null,
-   "registrations": 1423,
+   "registrations": 2115,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -2653,7 +2146,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2697,7 +2190,7 @@
     "max": 4
    },
    "prize": 100000,
-   "registrations": 988,
+   "registrations": 1060,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -2736,7 +2229,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -2791,7 +2284,7 @@
     "max": 4
    },
    "prize": 300000,
-   "registrations": 183,
+   "registrations": 181,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -2826,7 +2319,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-25T20:09:55.289Z",
@@ -2905,86 +2398,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
-   "changes": []
-  },
-  {
-   "id": "unstop-1847928",
-   "keys": [
-    "unstop-1847928"
-   ],
-   "title": "Ingenium PRAGYAN'27 - Hardware Hackathon",
-   "organiser": "National Institute of Technology (NIT), Tiruchirappalli",
-   "city": null,
-   "state": null,
-   "inTN": true,
-   "mode": "online",
-   "kind": "hackathon",
-   "start": "2027-02-18T18:30:00.000Z",
-   "end": "2027-02-21T18:29:00.000Z",
-   "deadline": {
-    "at": "2026-12-31T18:29:00.000Z",
-    "day": "2026-12-31",
-    "midnight": false
-   },
-   "allDates": [
-    {
-     "source": "unstop",
-     "from": "site",
-     "at": "2026-12-31T18:29:00.000Z",
-     "day": "2026-12-31"
-    }
-   ],
-   "datesDiffer": false,
-   "payBy": null,
-   "fee": {
-    "min": null,
-    "max": null,
-    "unit": null,
-    "free": true
-   },
-   "feeNote": null,
-   "team": {
-    "min": 2,
-    "max": 5
-   },
-   "prize": 150000,
-   "registrations": 2091,
-   "eligibility": [
-    "Engineering Students",
-    "Postgraduate",
-    "Undergraduate",
-    "Management",
-    "Arts, Commerce, Sciences & Others"
-   ],
-   "rounds": [
-    {
-     "title": "Abstract Submission",
-     "start": "2026-12-10T18:30:00.000Z",
-     "end": "2026-12-31T18:29:00.000Z"
-    },
-    {
-     "title": "Online Presentation",
-     "start": "2027-01-17T18:30:00.000Z",
-     "end": "2027-01-23T18:30:00.000Z"
-    },
-    {
-     "title": "Final Round",
-     "start": "2027-02-18T18:30:00.000Z",
-     "end": "2027-02-21T18:29:00.000Z"
-    }
-   ],
-   "links": [
-    {
-     "source": "unstop",
-     "register": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928",
-     "page": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928"
-    }
-   ],
-   "status": "open",
-   "notListedOn": [],
-   "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3045,7 +2459,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 68,
+   "registrations": 74,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -3077,7 +2491,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3138,7 +2552,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3205,7 +2619,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3280,7 +2694,7 @@
     "knowafest"
    ],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3339,7 +2753,7 @@
     "devfolio"
    ],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3387,7 +2801,7 @@
     "max": 5
    },
    "prize": 250000,
-   "registrations": 994,
+   "registrations": 1010,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -3434,8 +2848,106 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
+  },
+  {
+   "id": "unstop-1786652",
+   "keys": [
+    "unstop-1786652"
+   ],
+   "title": "VYTRON'26 Hackathon",
+   "organiser": "Droidecks",
+   "city": null,
+   "state": null,
+   "inTN": false,
+   "mode": "online",
+   "kind": "hackathon",
+   "start": null,
+   "end": null,
+   "deadline": {
+    "at": "2026-12-31T18:30:05.000Z",
+    "day": "2026-12-31",
+    "midnight": true
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2026-12-31T18:30:05.000Z",
+     "day": "2026-12-31"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 4
+   },
+   "prize": 200000,
+   "registrations": 2505,
+   "eligibility": [
+    "Engineering Students",
+    "Postgraduate",
+    "Undergraduate",
+    "Management"
+   ],
+   "rounds": [],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+     "page": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": null,
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": [
+    {
+     "at": "2026-12-27T05:45:58.528Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-25T18:30:05.000Z",
+     "to": "2026-12-27T18:30:05.000Z"
+    },
+    {
+     "at": "2026-12-28T06:33:58.273Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-27T18:30:05.000Z",
+     "to": "2026-12-28T18:30:05.000Z"
+    },
+    {
+     "at": "2026-12-29T07:07:55.280Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-28T18:30:05.000Z",
+     "to": "2026-12-29T18:30:05.000Z"
+    },
+    {
+     "at": "2026-12-30T06:27:51.372Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-29T18:30:05.000Z",
+     "to": "2026-12-30T18:30:05.000Z"
+    },
+    {
+     "at": "2026-12-31T06:22:34.814Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-30T18:30:05.000Z",
+     "to": "2026-12-31T18:30:05.000Z"
+    }
+   ]
   },
   {
    "id": "unstop-1836827",
@@ -3478,7 +2990,7 @@
     "max": 6
    },
    "prize": null,
-   "registrations": 643,
+   "registrations": 658,
    "eligibility": [
     "All"
    ],
@@ -3499,7 +3011,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -3551,7 +3063,7 @@
     "max": 5
    },
    "prize": null,
-   "registrations": 152,
+   "registrations": 182,
    "eligibility": [
     "Engineering Students",
     "Undergraduate"
@@ -3567,7 +3079,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3611,7 +3123,7 @@
     "max": 5
    },
    "prize": 100000,
-   "registrations": 114,
+   "registrations": 120,
    "eligibility": [
     "All"
    ],
@@ -3619,7 +3131,7 @@
     {
      "title": "Video Submission deadline",
      "start": "2026-11-27T18:39:00.000Z",
-     "end": "2026-12-29T18:29:00.000Z"
+     "end": "2026-12-30T18:29:00.000Z"
     },
     {
      "title": "Final round",
@@ -3637,7 +3149,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -3719,7 +3231,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3786,7 +3298,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -3830,7 +3342,7 @@
     "max": 4
    },
    "prize": 22000,
-   "registrations": 5,
+   "registrations": 8,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -3862,7 +3374,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-27T05:45:58.528Z",
@@ -3914,7 +3426,7 @@
     "max": 4
    },
    "prize": 300000,
-   "registrations": 3407,
+   "registrations": 3560,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -3947,7 +3459,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4014,7 +3526,74 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-bio-chip-2027-vlsi-and-edge-ai-for-next-generation-healthcare",
+   "keys": [
+    "knowafest-bio-chip-2027-vlsi-and-edge-ai-for-next-generation-healthcare"
+   ],
+   "title": "Bio Chip 2027- VLSI and Edge AI for Next Generation Healthcare",
+   "organiser": "SRM Institute of Science and Technology (SRMIST) Tiruchirappalli Campus",
+   "city": null,
+   "state": null,
+   "inTN": true,
+   "mode": "online",
+   "kind": "competition",
+   "start": "2027-01-04T04:30:00.000Z",
+   "end": "2027-01-09T06:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-02T18:29:00.000Z",
+    "day": "2027-01-02",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-02T18:29:00.000Z",
+     "day": "2027-01-02"
+    },
+    {
+     "source": "knowafest",
+     "from": "text",
+     "at": "2027-01-03T18:29:00.000Z",
+     "day": "2027-01-03"
+    }
+   ],
+   "datesDiffer": true,
+   "payBy": {
+    "at": "2027-01-02T18:29:00.000Z",
+    "day": "2027-01-02",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 300,
+    "max": 300,
+    "unit": "person",
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://www.srmtrichy.edu.in/division-details/BME",
+     "page": "https://www.knowafest.com/event/bio-chip-2027-vlsi-and-edge-ai-for-next-generation-healthcare"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4075,7 +3654,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4142,8 +3721,73 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
+  },
+  {
+   "id": "devfolio-innerve-11",
+   "keys": [
+    "devfolio-innerve-11"
+   ],
+   "title": "Innerve 11.0",
+   "organiser": null,
+   "city": "Pune",
+   "state": "Maharashtra",
+   "inTN": false,
+   "mode": "offline",
+   "kind": "hackathon",
+   "start": "2027-01-29T04:30:00.000Z",
+   "end": "2027-01-30T04:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-02T18:29:00.000Z",
+    "day": "2027-01-02",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "devfolio",
+     "from": "site",
+     "at": "2027-01-02T18:29:00.000Z",
+     "day": "2027-01-02"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": null
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 4
+   },
+   "prize": null,
+   "registrations": 4130,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "devfolio",
+     "register": "https://innerve-11.devfolio.co/",
+     "page": "https://innerve-11.devfolio.co/"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": null,
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": [
+    {
+     "at": "2026-12-31T06:22:34.814Z",
+     "field": "deadline",
+     "source": "devfolio",
+     "from": "2026-12-30T18:29:00.000Z",
+     "to": "2027-01-02T18:29:00.000Z"
+    }
+   ]
   },
   {
    "id": "unstop-1852523",
@@ -4186,7 +3830,7 @@
     "max": 6
    },
    "prize": 35000,
-   "registrations": 1262,
+   "registrations": 1324,
    "eligibility": [
     "Engineering Students",
     "Undergraduate"
@@ -4213,7 +3857,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4257,7 +3901,7 @@
     "max": 1
    },
    "prize": 13000,
-   "registrations": 4673,
+   "registrations": 4856,
    "eligibility": [
     "All"
    ],
@@ -4283,7 +3927,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-26T05:53:25.582Z",
@@ -4342,7 +3986,7 @@
     "max": 1
    },
    "prize": 3000,
-   "registrations": 91,
+   "registrations": 92,
    "eligibility": [
     "School Students"
    ],
@@ -4357,7 +4001,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4401,7 +4045,7 @@
     "max": 2
    },
    "prize": 150000,
-   "registrations": 3543,
+   "registrations": 3761,
    "eligibility": [
     "All"
    ],
@@ -4437,7 +4081,72 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "unstop-1906391",
+   "keys": [
+    "unstop-1906391"
+   ],
+   "title": "NASA-Themed LEGO Construction Challenge | Shaastra IIT Madras x US Consulate General Chennai",
+   "organiser": "Indian Institute of Technology (IIT), Madras",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "competition",
+   "start": "2027-01-05T18:30:00.000Z",
+   "end": "2027-01-06T18:29:00.000Z",
+   "deadline": {
+    "at": "2027-01-03T11:30:00.000Z",
+    "day": "2027-01-03",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2027-01-03T11:30:00.000Z",
+     "day": "2027-01-03"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 3,
+    "max": 3
+   },
+   "prize": null,
+   "registrations": 2,
+   "eligibility": [
+    "Engineering Students",
+    "Postgraduate",
+    "Undergraduate",
+    "Management",
+    "Medical",
+    "Law",
+    "Arts, Commerce, Sciences & Others"
+   ],
+   "rounds": [],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/competitions/nasa-themed-lego-construction-challenge-shaastra-iit-madras-x-us-consulate-general-chennai-iit-madras-1906391",
+     "page": "https://unstop.com/competitions/nasa-themed-lego-construction-challenge-shaastra-iit-madras-x-us-consulate-general-chennai-iit-madras-1906391"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4513,8 +4222,95 @@
     "unstop"
    ],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
+  },
+  {
+   "id": "unstop-1847928",
+   "keys": [
+    "unstop-1847928"
+   ],
+   "title": "Ingenium PRAGYAN'27 - Hardware Hackathon",
+   "organiser": "National Institute of Technology (NIT), Tiruchirappalli",
+   "city": null,
+   "state": null,
+   "inTN": true,
+   "mode": "online",
+   "kind": "hackathon",
+   "start": "2027-02-18T18:30:00.000Z",
+   "end": "2027-02-21T18:29:00.000Z",
+   "deadline": {
+    "at": "2027-01-03T18:29:00.000Z",
+    "day": "2027-01-03",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2027-01-03T18:29:00.000Z",
+     "day": "2027-01-03"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 5
+   },
+   "prize": 150000,
+   "registrations": 2304,
+   "eligibility": [
+    "Engineering Students",
+    "Postgraduate",
+    "Undergraduate",
+    "Management",
+    "Arts, Commerce, Sciences & Others"
+   ],
+   "rounds": [
+    {
+     "title": "Abstract Submission",
+     "start": "2026-12-10T18:30:00.000Z",
+     "end": "2027-01-03T18:29:00.000Z"
+    },
+    {
+     "title": "Online Presentation",
+     "start": "2027-01-17T18:30:00.000Z",
+     "end": "2027-01-23T18:30:00.000Z"
+    },
+    {
+     "title": "Final Round",
+     "start": "2027-02-18T18:30:00.000Z",
+     "end": "2027-02-21T18:29:00.000Z"
+    }
+   ],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928",
+     "page": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": null,
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": [
+    {
+     "at": "2026-12-31T06:22:34.814Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-31T18:29:00.000Z",
+     "to": "2027-01-03T18:29:00.000Z"
+    }
+   ]
   },
   {
    "id": "unstop-1883353",
@@ -4583,9 +4379,11 @@
     }
    ],
    "status": "open",
-   "notListedOn": [],
+   "notListedOn": [
+    "unstop"
+   ],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4629,7 +4427,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 114,
+   "registrations": 124,
    "eligibility": [],
    "rounds": [],
    "links": [
@@ -4642,7 +4440,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4686,7 +4484,7 @@
     "max": 3
    },
    "prize": null,
-   "registrations": 168,
+   "registrations": 177,
    "eligibility": [
     "All"
    ],
@@ -4701,7 +4499,74 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-25T20:09:55.289Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-transforming-electrical-engineering-through-artificial-intelligence-and-machine-learning",
+   "keys": [
+    "knowafest-transforming-electrical-engineering-through-artificial-intelligence-and-machine-learning"
+   ],
+   "title": "Transforming Electrical Engineering through Artificial Intelligence and Machine Learning 2027",
+   "organiser": "Solamalai College of Engineering",
+   "city": null,
+   "state": null,
+   "inTN": true,
+   "mode": "online",
+   "kind": "competition",
+   "start": "2027-01-04T03:30:00.000Z",
+   "end": "2027-01-08T12:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-04T04:30:00.000Z",
+    "day": "2027-01-04",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2026-12-03T18:29:00.000Z",
+     "day": "2026-12-03"
+    },
+    {
+     "source": "knowafest",
+     "from": "text",
+     "at": "2027-01-04T04:30:00.000Z",
+     "day": "2027-01-04"
+    }
+   ],
+   "datesDiffer": true,
+   "payBy": {
+    "at": "2027-01-04T04:30:00.000Z",
+    "day": "2027-01-04",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 100,
+    "max": 100,
+    "unit": "person",
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://docs.google.com/forms/d/e/1FAIpQLSflGOr7b1s-bSqvDaizXbFDAR5890xtt09yUGa79pIJGvfvug/viewform?usp=header",
+     "page": "https://www.knowafest.com/event/transforming-electrical-engineering-through-artificial-intelligence-and-machine-learning"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4745,7 +4610,7 @@
     "max": 4
    },
    "prize": 600000,
-   "registrations": 8515,
+   "registrations": 8737,
    "eligibility": [
     "All"
    ],
@@ -4771,7 +4636,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4819,7 +4684,7 @@
     "max": 4
    },
    "prize": 250000,
-   "registrations": 111,
+   "registrations": 116,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -4851,7 +4716,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4918,7 +4783,7 @@
     "max": 5
    },
    "prize": null,
-   "registrations": 2190,
+   "registrations": 2231,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -4946,7 +4811,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -4990,7 +4855,7 @@
     "max": 1
    },
    "prize": null,
-   "registrations": 2900,
+   "registrations": 2907,
    "eligibility": [
     "All"
    ],
@@ -5031,7 +4896,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-30T06:27:51.372Z",
@@ -5039,6 +4904,93 @@
      "source": "unstop",
      "from": "2026-12-27T18:51:38.000Z",
      "to": "2027-01-05T18:01:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "unstop-1874225",
+   "keys": [
+    "unstop-1874225"
+   ],
+   "title": "FinFUSION - The Finance Challenge | GLIM Chennai x IIT Madras",
+   "organiser": "Great Lakes Institute of Management (GLIM), Chennai",
+   "city": null,
+   "state": null,
+   "inTN": true,
+   "mode": "online",
+   "kind": "competition",
+   "start": null,
+   "end": null,
+   "deadline": {
+    "at": "2027-01-05T18:29:00.000Z",
+    "day": "2027-01-05",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2027-01-05T18:29:00.000Z",
+     "day": "2027-01-05"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 4
+   },
+   "prize": 20000,
+   "registrations": 331,
+   "eligibility": [
+    "Engineering Students",
+    "Postgraduate",
+    "Undergraduate",
+    "Management",
+    "Arts, Commerce, Sciences & Others"
+   ],
+   "rounds": [
+    {
+     "title": "The Finance Quiz",
+     "start": "2026-12-20T04:30:00.000Z",
+     "end": "2027-01-05T18:29:00.000Z"
+    },
+    {
+     "title": "Case Submission",
+     "start": "2026-12-31T04:30:00.000Z",
+     "end": "2027-01-05T18:29:00.000Z"
+    },
+    {
+     "title": "Final Round - Campus Presentation",
+     "start": "2026-12-24T04:30:00.000Z",
+     "end": "2027-01-24T10:30:00.000Z"
+    }
+   ],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225",
+     "page": "https://unstop.com/competitions/finfusion-the-finance-challenge-glim-chennai-x-iit-madras-great-lakes-institute-of-management-glim-chennai-1874225"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": null,
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": [
+    {
+     "at": "2026-12-31T06:22:34.814Z",
+     "field": "deadline",
+     "source": "unstop",
+     "from": "2026-12-30T18:29:00.000Z",
+     "to": "2027-01-05T18:29:00.000Z"
     }
    ]
   },
@@ -5083,7 +5035,7 @@
     "max": 4
    },
    "prize": 20000,
-   "registrations": 2075,
+   "registrations": 2146,
    "eligibility": [
     "All"
    ],
@@ -5104,7 +5056,74 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-30T06:27:51.372Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-thiraithiran",
+   "keys": [
+    "knowafest-thiraithiran"
+   ],
+   "title": "Thiraithiran 2026",
+   "organiser": "Kumaraguru College of Technology",
+   "city": null,
+   "state": null,
+   "inTN": true,
+   "mode": "online",
+   "kind": "competition",
+   "start": "2026-12-29T03:30:00.000Z",
+   "end": "2027-01-06T12:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-05T18:29:00.000Z",
+    "day": "2027-01-05",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "text",
+     "at": "2027-01-05T18:29:00.000Z",
+     "day": "2027-01-05"
+    },
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-06T12:30:00.000Z",
+     "day": "2027-01-06"
+    }
+   ],
+   "datesDiffer": true,
+   "payBy": {
+    "at": "2027-01-05T18:29:00.000Z",
+    "day": "2027-01-05",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 199,
+    "max": 199,
+    "unit": null,
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://tat.kumaraguru.in/en/events/thiraithiran-short-film-competition",
+     "page": "https://www.knowafest.com/event/thiraithiran"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5165,7 +5184,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5232,7 +5251,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5276,7 +5295,7 @@
     "max": 4
    },
    "prize": 150000,
-   "registrations": 277,
+   "registrations": 296,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5313,7 +5332,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5357,7 +5376,7 @@
     "max": 1
    },
    "prize": 50,
-   "registrations": 280,
+   "registrations": 407,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5385,7 +5404,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5440,7 +5459,7 @@
     "max": 2
    },
    "prize": null,
-   "registrations": 12,
+   "registrations": 15,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5462,7 +5481,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5506,7 +5525,7 @@
     "max": 2
    },
    "prize": null,
-   "registrations": 51,
+   "registrations": 56,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5525,7 +5544,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5575,7 +5594,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 3181,
+   "registrations": 3179,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5617,7 +5636,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-30T06:27:51.372Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5685,9 +5704,11 @@
     }
    ],
    "status": "open",
-   "notListedOn": [],
+   "notListedOn": [
+    "unstop"
+   ],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -5739,7 +5760,7 @@
     "max": 5
    },
    "prize": null,
-   "registrations": 148,
+   "registrations": 188,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5766,7 +5787,68 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-clutural-lens",
+   "keys": [
+    "knowafest-clutural-lens"
+   ],
+   "title": "Clutural lens",
+   "organiser": "Kumaraguru College of Technology",
+   "city": null,
+   "state": null,
+   "inTN": true,
+   "mode": "online",
+   "kind": "competition",
+   "start": "2026-12-28T12:30:00.000Z",
+   "end": "2027-01-06T12:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-06T12:30:00.000Z",
+    "day": "2027-01-06",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-06T12:30:00.000Z",
+     "day": "2027-01-06"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-01-06T12:30:00.000Z",
+    "day": "2027-01-06",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 199,
+    "max": 199,
+    "unit": null,
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://tat.kumaraguru.in/en/events/photography-contest",
+     "page": "https://www.knowafest.com/event/clutural-lens"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5814,7 +5896,7 @@
     "max": 5
    },
    "prize": null,
-   "registrations": 66,
+   "registrations": 71,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -5831,7 +5913,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -5887,7 +5969,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 168,
+   "registrations": 175,
    "eligibility": [
     "All"
    ],
@@ -5918,7 +6000,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -5979,7 +6061,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6046,7 +6128,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6113,7 +6195,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6180,7 +6262,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6247,7 +6329,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6308,7 +6390,7 @@
     "max": 5
    },
    "prize": 30000,
-   "registrations": 40,
+   "registrations": 44,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -6335,7 +6417,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6402,7 +6484,74 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-e-sevai-training",
+   "keys": [
+    "knowafest-e-sevai-training"
+   ],
+   "title": "E-Sevai training 2027",
+   "organiser": "Jai Shriram Engineering College",
+   "city": "Tirupur",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "competition",
+   "start": "2027-01-08T03:30:00.000Z",
+   "end": "2027-01-08T12:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-07T17:35:00.000Z",
+    "day": "2027-01-07",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-07T17:35:00.000Z",
+     "day": "2027-01-07"
+    },
+    {
+     "source": "knowafest",
+     "from": "text",
+     "at": "2027-01-07T18:29:00.000Z",
+     "day": "2027-01-07"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-01-07T17:35:00.000Z",
+    "day": "2027-01-07",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 1000,
+    "max": 1000,
+    "unit": null,
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://forms.gle/i3z82jaj6CgyE5bF9",
+     "page": "https://www.knowafest.com/event/e-sevai-training"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6452,7 +6601,7 @@
     "max": 4
    },
    "prize": 300000,
-   "registrations": 385,
+   "registrations": 435,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -6482,7 +6631,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-30T06:27:51.372Z",
@@ -6540,7 +6689,7 @@
     "max": 4
    },
    "prize": 240000,
-   "registrations": 756,
+   "registrations": 789,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -6561,7 +6710,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-27T05:45:58.528Z",
@@ -6578,6 +6727,81 @@
      "to": "2027-01-07T18:29:00.000Z"
     }
    ]
+  },
+  {
+   "id": "unstop-1852166",
+   "keys": [
+    "unstop-1852166"
+   ],
+   "title": "MLCodefest Hackathon",
+   "organiser": "Indian Institute of Technology (IIT), Jodhpur",
+   "city": "Jodhpur",
+   "state": "Rajasthan",
+   "inTN": false,
+   "mode": "offline",
+   "kind": "hackathon",
+   "start": "2027-02-26T06:00:00.000Z",
+   "end": "2027-02-26T07:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-07T18:29:00.000Z",
+    "day": "2027-01-07",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2027-01-07T18:29:00.000Z",
+     "day": "2027-01-07"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 1,
+    "max": 6
+   },
+   "prize": 15000,
+   "registrations": 2002,
+   "eligibility": [
+    "All"
+   ],
+   "rounds": [
+    {
+     "title": "Mid Evaluation Round",
+     "start": "2027-01-16T18:30:00.000Z",
+     "end": "2027-01-17T18:29:00.000Z"
+    },
+    {
+     "title": "Final Pipeline Submission",
+     "start": "2027-02-25T02:30:00.000Z",
+     "end": "2027-02-26T02:30:00.000Z"
+    },
+    {
+     "title": "Offline Presentation and Live Demo",
+     "start": "2027-02-26T06:00:00.000Z",
+     "end": "2027-02-26T07:30:00.000Z"
+    }
+   ],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+     "page": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
   },
   {
    "id": "unstop-1829531",
@@ -6620,7 +6844,7 @@
     "max": 4
    },
    "prize": 450000,
-   "registrations": 2419,
+   "registrations": 2504,
    "eligibility": [
     "All"
    ],
@@ -6656,7 +6880,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6700,7 +6924,7 @@
     "max": 4
    },
    "prize": 350000,
-   "registrations": 1603,
+   "registrations": 1630,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -6732,7 +6956,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -6791,7 +7015,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 2463,
+   "registrations": 2477,
    "eligibility": [
     "All"
    ],
@@ -6822,7 +7046,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6866,7 +7090,7 @@
     "max": 6
    },
    "prize": null,
-   "registrations": 2194,
+   "registrations": 2336,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -6900,7 +7124,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -6950,7 +7174,7 @@
     "max": 4
    },
    "prize": 18000,
-   "registrations": 5,
+   "registrations": 8,
    "eligibility": [
     "Engineering Students",
     "Undergraduate"
@@ -6982,7 +7206,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-27T05:45:58.528Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -7034,7 +7258,7 @@
     "max": 4
    },
    "prize": 125000,
-   "registrations": 176,
+   "registrations": 225,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -7069,7 +7293,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7124,7 +7348,7 @@
     "max": 6
    },
    "prize": 35000,
-   "registrations": 94,
+   "registrations": 102,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -7162,7 +7386,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7206,7 +7430,7 @@
     "max": 4
    },
    "prize": 1500000,
-   "registrations": 3511,
+   "registrations": 3763,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -7236,7 +7460,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7280,7 +7504,7 @@
     "max": 2
    },
    "prize": null,
-   "registrations": 9007,
+   "registrations": 10265,
    "eligibility": [
     "All"
    ],
@@ -7316,7 +7540,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-29T07:07:55.280Z",
@@ -7368,7 +7592,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 83,
+   "registrations": 139,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -7412,7 +7636,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7456,7 +7680,7 @@
     "max": 4
    },
    "prize": 20000,
-   "registrations": 240,
+   "registrations": 245,
    "eligibility": [
     "All"
    ],
@@ -7482,13 +7706,14 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
    "id": "unstop-1890458",
    "keys": [
-    "unstop-1890458"
+    "unstop-1890458",
+    "knowafest-easwari-aakam-hackfest-27"
    ],
    "title": "Easwari AAKAM Hackfest '27",
    "organiser": "SRM Easwari Engineering College (SRMEEC), Ramapuram",
@@ -7497,14 +7722,20 @@
    "inTN": true,
    "mode": "hybrid",
    "kind": "hackathon",
-   "start": "2027-01-20T02:30:00.000Z",
+   "start": "2027-01-20T03:30:00.000Z",
    "end": "2027-01-21T07:30:00.000Z",
    "deadline": {
-    "at": "2027-01-10T18:29:13.000Z",
+    "at": "2027-01-10T18:29:00.000Z",
     "day": "2027-01-10",
     "midnight": false
    },
    "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-10T18:29:00.000Z",
+     "day": "2027-01-10"
+    },
     {
      "source": "unstop",
      "from": "site",
@@ -7514,7 +7745,7 @@
    ],
    "datesDiffer": false,
    "payBy": {
-    "at": "2027-01-10T18:29:13.000Z",
+    "at": "2027-01-10T18:29:00.000Z",
     "day": "2027-01-10",
     "label": "assumed"
    },
@@ -7530,7 +7761,7 @@
     "max": 4
    },
    "prize": 2025000,
-   "registrations": 404,
+   "registrations": 541,
    "eligibility": [
     "All"
    ],
@@ -7551,12 +7782,78 @@
      "source": "unstop",
      "register": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
      "page": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458"
+    },
+    {
+     "source": "knowafest",
+     "register": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458?rstatus=1",
+     "page": "https://www.knowafest.com/event/easwari-aakam-hackfest-27"
     }
    ],
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "devfolio-woc6",
+   "keys": [
+    "devfolio-woc6"
+   ],
+   "title": "Winter of Code 6.0",
+   "organiser": null,
+   "city": null,
+   "state": null,
+   "inTN": false,
+   "mode": "offline",
+   "kind": "hackathon",
+   "start": "2027-01-09T18:30:00.000Z",
+   "end": "2027-01-19T18:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-10T18:29:00.000Z",
+    "day": "2027-01-10",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "devfolio",
+     "from": "site",
+     "at": "2027-01-10T18:29:00.000Z",
+     "day": "2027-01-10"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-01-10T18:29:00.000Z",
+    "day": "2027-01-10",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": 1,
+    "max": 1
+   },
+   "prize": null,
+   "registrations": 2182,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "devfolio",
+     "register": "https://woc6.devfolio.co/",
+     "page": "https://woc6.devfolio.co/"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7600,7 +7897,7 @@
     "max": 4
    },
    "prize": 30000,
-   "registrations": 24,
+   "registrations": 25,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -7638,7 +7935,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7682,7 +7979,7 @@
     "max": 3
    },
    "prize": null,
-   "registrations": 6,
+   "registrations": 129,
    "eligibility": [
     "All"
    ],
@@ -7713,7 +8010,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-30T06:27:51.372Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7757,7 +8054,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 679,
+   "registrations": 701,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -7782,7 +8079,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7826,7 +8123,7 @@
     "max": 3
    },
    "prize": 3000000,
-   "registrations": 100,
+   "registrations": 133,
    "eligibility": [
     "All"
    ],
@@ -7841,7 +8138,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7885,7 +8182,7 @@
     "max": 3
    },
    "prize": 3250000,
-   "registrations": 90,
+   "registrations": 183,
    "eligibility": [
     "All"
    ],
@@ -7900,7 +8197,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -7944,7 +8241,7 @@
     "max": 3
    },
    "prize": 3000000,
-   "registrations": 69,
+   "registrations": 99,
    "eligibility": [
     "All"
    ],
@@ -7959,7 +8256,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8003,7 +8300,7 @@
     "max": 3
    },
    "prize": 3000000,
-   "registrations": 55,
+   "registrations": 73,
    "eligibility": [
     "All"
    ],
@@ -8018,7 +8315,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8062,7 +8359,7 @@
     "max": 3
    },
    "prize": 3000000,
-   "registrations": 48,
+   "registrations": 55,
    "eligibility": [
     "All"
    ],
@@ -8077,7 +8374,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8121,7 +8418,7 @@
     "max": 3
    },
    "prize": 3000000,
-   "registrations": 309,
+   "registrations": 336,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -8166,7 +8463,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-28T06:33:58.273Z",
@@ -8218,7 +8515,7 @@
     "max": 3
    },
    "prize": 4603000,
-   "registrations": 93,
+   "registrations": 193,
    "eligibility": [
     "All"
    ],
@@ -8239,7 +8536,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-30T06:27:51.372Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8289,7 +8586,7 @@
     "max": 4
    },
    "prize": 200000,
-   "registrations": 2141,
+   "registrations": 2145,
    "eligibility": [
     "All"
    ],
@@ -8320,7 +8617,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8368,7 +8665,7 @@
     "max": 4
    },
    "prize": 300000,
-   "registrations": 1427,
+   "registrations": 1462,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -8397,7 +8694,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8441,7 +8738,7 @@
     "max": 4
    },
    "prize": 370000,
-   "registrations": 5467,
+   "registrations": 5606,
    "eligibility": [
     "All"
    ],
@@ -8482,7 +8779,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8526,7 +8823,7 @@
     "max": 3
    },
    "prize": null,
-   "registrations": 5123,
+   "registrations": 5124,
    "eligibility": [],
    "rounds": [
     {
@@ -8680,7 +8977,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8724,7 +9021,7 @@
     "max": 5
    },
    "prize": 500000,
-   "registrations": 84697,
+   "registrations": 96707,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -8771,7 +9068,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8815,7 +9112,7 @@
     "max": 1
    },
    "prize": 80000,
-   "registrations": 3223,
+   "registrations": 3261,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -8834,7 +9131,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -8895,7 +9192,7 @@
     "max": 5
    },
    "prize": 35000,
-   "registrations": 117,
+   "registrations": 126,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -8938,7 +9235,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9015,7 +9312,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9059,7 +9356,7 @@
     "max": 4
    },
    "prize": 24000,
-   "registrations": 18,
+   "registrations": 20,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -9097,7 +9394,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9141,7 +9438,7 @@
     "max": 3
    },
    "prize": 60000,
-   "registrations": 127,
+   "registrations": 138,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -9178,7 +9475,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9222,7 +9519,7 @@
     "max": 3
    },
    "prize": 50000,
-   "registrations": 170,
+   "registrations": 173,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -9254,7 +9551,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9298,7 +9595,7 @@
     "max": 3
    },
    "prize": 50000,
-   "registrations": 61,
+   "registrations": 62,
    "eligibility": [
     "Engineering Students",
     "Undergraduate",
@@ -9334,7 +9631,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9378,7 +9675,7 @@
     "max": 4
    },
    "prize": 80000,
-   "registrations": 98,
+   "registrations": 101,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -9415,7 +9712,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9459,7 +9756,7 @@
     "max": 3
    },
    "prize": 100000,
-   "registrations": 95,
+   "registrations": 101,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -9496,7 +9793,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9577,7 +9874,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9621,7 +9918,7 @@
     "max": 4
    },
    "prize": 70000,
-   "registrations": 88,
+   "registrations": 89,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -9658,7 +9955,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9702,7 +9999,7 @@
     "max": 5
    },
    "prize": 300000,
-   "registrations": 766,
+   "registrations": 1086,
    "eligibility": [
     "All"
    ],
@@ -9728,7 +10025,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-25T20:09:55.289Z",
@@ -9791,7 +10088,7 @@
     "max": 3
    },
    "prize": 200000,
-   "registrations": 64,
+   "registrations": 76,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -9818,7 +10115,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9862,7 +10159,7 @@
     "max": 1
    },
    "prize": 300000,
-   "registrations": 1418,
+   "registrations": 1474,
    "eligibility": [
     "All"
    ],
@@ -9883,7 +10180,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -9927,7 +10224,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 3381,
+   "registrations": 3393,
    "eligibility": [
     "All"
    ],
@@ -9953,7 +10250,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-27T05:45:58.528Z",
@@ -10016,7 +10313,7 @@
     "max": 4
    },
    "prize": 22500,
-   "registrations": 286,
+   "registrations": 292,
    "eligibility": [
     "Engineering Students",
     "Undergraduate"
@@ -10037,7 +10334,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10092,7 +10389,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 1482,
+   "registrations": 1509,
    "eligibility": [
     "All"
    ],
@@ -10112,7 +10409,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10166,7 +10463,7 @@
     "max": 4
    },
    "prize": 100000,
-   "registrations": 247,
+   "registrations": 279,
    "eligibility": [
     "Experienced Professionals",
     "Engineering Students",
@@ -10196,7 +10493,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10263,7 +10560,206 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-hackxelerate-27",
+   "keys": [
+    "knowafest-hackxelerate-27"
+   ],
+   "title": "HackXelerate '27",
+   "organiser": "KPR Institute of Engineering and Technology",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "hackathon",
+   "start": "2027-02-02T03:00:00.000Z",
+   "end": "2027-02-03T11:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-20T18:29:00.000Z",
+    "day": "2027-01-20",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-20T18:29:00.000Z",
+     "day": "2027-01-20"
+    },
+    {
+     "source": "knowafest",
+     "from": "text",
+     "at": "2027-01-20T18:29:00.000Z",
+     "day": "2027-01-20"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-01-20T18:29:00.000Z",
+    "day": "2027-01-20",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 600,
+    "max": 600,
+    "unit": "person",
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 4
+   },
+   "prize": 50000,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://dossier.events/event/01a29bec-b8af-7c35-bf4e-e53da13b5411?src=copy",
+     "page": "https://www.knowafest.com/event/hackxelerate-27"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-harmonia-2027",
+   "keys": [
+    "knowafest-harmonia-2027"
+   ],
+   "title": "Harmonia 2027",
+   "organiser": "Rajalakshmi Institute of Technology",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "hackathon",
+   "start": "2027-02-03T03:30:00.000Z",
+   "end": "2027-02-04T12:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-20T18:29:00.000Z",
+    "day": "2027-01-20",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-20T18:29:00.000Z",
+     "day": "2027-01-20"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-01-20T18:29:00.000Z",
+    "day": "2027-01-20",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 150,
+    "max": 150,
+    "unit": "person",
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": 1,
+    "max": 4
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://harmonia27-rit.vercel.app/",
+     "page": "https://www.knowafest.com/event/harmonia-2027"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-26T05:53:25.582Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": [
+    {
+     "at": "2026-12-31T06:22:34.814Z",
+     "field": "deadline",
+     "source": "knowafest",
+     "from": "2026-01-20T18:29:00.000Z",
+     "to": "2027-01-20T18:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "knowafest-next-generation-ai-integrated-biomedical-engineering-and-advanced-medical-devices-3d-bioprinting-cell-culture-electrospinning-and-patient-centric-desi",
+   "keys": [
+    "knowafest-next-generation-ai-integrated-biomedical-engineering-and-advanced-medical-devices-3d-bioprinting-cell-culture-electrospinning-and-patient-centric-desi"
+   ],
+   "title": "Next-Generation Ai-Integrated Biomedical Engineering and Advanced Medical Devices: 3D Bioprinting, Cell Culture, Electrospinning and Patient-Centric Design",
+   "organiser": "Hindusthan Institute of Technology",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "competition",
+   "start": "2027-02-08T04:00:00.000Z",
+   "end": "2027-02-12T11:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-20T18:29:00.000Z",
+    "day": "2027-01-20",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "text",
+     "at": "2027-01-20T18:29:00.000Z",
+     "day": "2027-01-20"
+    },
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-30T04:30:00.000Z",
+     "day": "2027-01-30"
+    }
+   ],
+   "datesDiffer": true,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://forms.gle/Mxst316mheLvd5m89",
+     "page": "https://www.knowafest.com/event/next-generation-ai-integrated-biomedical-engineering-and-advanced-medical-devices-3d-bioprinting-cell-culture-electrospinning-and-patient-centric-desi"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10330,7 +10826,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10374,7 +10870,7 @@
     "max": 1
    },
    "prize": 70000,
-   "registrations": 35170,
+   "registrations": 37359,
    "eligibility": [
     "All"
    ],
@@ -10395,7 +10891,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10462,7 +10958,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10506,7 +11002,7 @@
     "max": 2
    },
    "prize": null,
-   "registrations": 14,
+   "registrations": 16,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -10538,7 +11034,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10619,7 +11115,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10663,7 +11159,7 @@
     "max": 2
    },
    "prize": 50000,
-   "registrations": 68,
+   "registrations": 69,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -10705,7 +11201,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10781,7 +11277,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10867,7 +11363,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10911,7 +11407,7 @@
     "max": 3
    },
    "prize": 6000,
-   "registrations": 16,
+   "registrations": 17,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -10944,7 +11440,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -10988,7 +11484,7 @@
     "max": 4
    },
    "prize": 12000,
-   "registrations": 11,
+   "registrations": 12,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -11010,7 +11506,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11077,7 +11573,7 @@
     "max": 3
    },
    "prize": null,
-   "registrations": 948,
+   "registrations": 999,
    "eligibility": [
     "All"
    ],
@@ -11097,7 +11593,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11141,7 +11637,7 @@
     "max": 2
    },
    "prize": 230000,
-   "registrations": 425,
+   "registrations": 458,
    "eligibility": [
     "All"
    ],
@@ -11162,7 +11658,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11223,7 +11719,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11290,7 +11786,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-26T05:53:25.582Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11338,7 +11834,7 @@
     "max": 4
    },
    "prize": 200000,
-   "registrations": 134,
+   "registrations": 138,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -11368,7 +11864,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11429,7 +11925,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11473,7 +11969,7 @@
     "max": 4
    },
    "prize": 3550000,
-   "registrations": 1419,
+   "registrations": 1458,
    "eligibility": [
     "All"
    ],
@@ -11514,7 +12010,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11581,7 +12077,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11648,7 +12144,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11692,7 +12188,7 @@
     "max": 4
    },
    "prize": 600000,
-   "registrations": 475,
+   "registrations": 538,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -11713,7 +12209,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11780,7 +12276,143 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-acm-india-annual-event-2027",
+   "keys": [
+    "knowafest-acm-india-annual-event-2027"
+   ],
+   "title": "ACM India Annual Event 2027",
+   "organiser": "SRM Institute of Science and Technology Kattankulathur Campus",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "competition",
+   "start": "2027-02-13T03:30:00.000Z",
+   "end": "2027-02-13T12:30:00.000Z",
+   "deadline": {
+    "at": "2027-01-31T18:29:00.000Z",
+    "day": "2027-01-31",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-01-31T18:29:00.000Z",
+     "day": "2027-01-31"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-01-31T18:29:00.000Z",
+    "day": "2027-01-31",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 700,
+    "max": 700,
+    "unit": null,
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://www.explara.com/e/acm-india-annual-event-2027",
+     "page": "https://www.knowafest.com/event/acm-india-annual-event-2027"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "unstop-1867333",
+   "keys": [
+    "unstop-1867333"
+   ],
+   "title": "Open Terminal Season 1",
+   "organiser": "eleccio",
+   "city": "Delhi",
+   "state": "Delhi",
+   "inTN": false,
+   "mode": "offline",
+   "kind": "hackathon",
+   "start": "2027-03-06T05:34:00.000Z",
+   "end": "2027-03-31T05:35:00.000Z",
+   "deadline": {
+    "at": "2027-01-31T18:30:00.000Z",
+    "day": "2027-01-31",
+    "midnight": true
+   },
+   "allDates": [
+    {
+     "source": "unstop",
+     "from": "site",
+     "at": "2027-01-31T18:30:00.000Z",
+     "day": "2027-01-31"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": null,
+   "fee": {
+    "min": null,
+    "max": null,
+    "unit": null,
+    "free": true
+   },
+   "feeNote": null,
+   "team": {
+    "min": 2,
+    "max": 4
+   },
+   "prize": 100000,
+   "registrations": 2023,
+   "eligibility": [
+    "All"
+   ],
+   "rounds": [
+    {
+     "title": "Profile Review Round",
+     "start": "2027-01-05T05:32:00.000Z",
+     "end": "2027-02-01T05:32:00.000Z"
+    },
+    {
+     "title": "Project Submission Round",
+     "start": "2027-02-01T05:33:00.000Z",
+     "end": "2027-02-28T05:34:00.000Z"
+    },
+    {
+     "title": "Offline Hackathon at Microsoft Offices — Shortlisted Teams",
+     "start": "2027-03-06T05:34:00.000Z",
+     "end": "2027-03-31T05:35:00.000Z"
+    }
+   ],
+   "links": [
+    {
+     "source": "unstop",
+     "register": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333",
+     "page": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11824,7 +12456,7 @@
     "max": 4
    },
    "prize": 450000,
-   "registrations": 2808,
+   "registrations": 2911,
    "eligibility": [
     "All"
    ],
@@ -11860,7 +12492,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11908,7 +12540,7 @@
     "max": 4
    },
    "prize": 50000,
-   "registrations": 6,
+   "registrations": 8,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -11925,7 +12557,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-28T06:33:58.273Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -11992,7 +12624,68 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
+   "changes": []
+  },
+  {
+   "id": "knowafest-vimsmart-2k27-vice-city-edition",
+   "keys": [
+    "knowafest-vimsmart-2k27-vice-city-edition"
+   ],
+   "title": "VIMSMART 2K27 – Vice City Edition",
+   "organiser": "Vivekananda institute of Management Studies Coimbatore",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "inTN": true,
+   "mode": "offline",
+   "kind": "competition",
+   "start": "2027-02-12T03:30:00.000Z",
+   "end": "2027-02-12T11:30:00.000Z",
+   "deadline": {
+    "at": "2027-02-06T18:29:00.000Z",
+    "day": "2027-02-06",
+    "midnight": false
+   },
+   "allDates": [
+    {
+     "source": "knowafest",
+     "from": "site",
+     "at": "2027-02-06T18:29:00.000Z",
+     "day": "2027-02-06"
+    }
+   ],
+   "datesDiffer": false,
+   "payBy": {
+    "at": "2027-02-06T18:29:00.000Z",
+    "day": "2027-02-06",
+    "label": "assumed"
+   },
+   "fee": {
+    "min": 199,
+    "max": 199,
+    "unit": null,
+    "free": false
+   },
+   "feeNote": null,
+   "team": {
+    "min": null,
+    "max": null
+   },
+   "prize": null,
+   "registrations": null,
+   "eligibility": [],
+   "rounds": [],
+   "links": [
+    {
+     "source": "knowafest",
+     "register": "https://docs.google.com/forms/d/e/1FAIpQLSc5Qj5pD5M5cL1jxNwEo2oWLgO0LxBMSDrsN7TPbr64mdMzcA/viewform",
+     "page": "https://www.knowafest.com/event/vimsmart-2k27-vice-city-edition"
+    }
+   ],
+   "status": "open",
+   "notListedOn": [],
+   "firstSeen": "2026-12-31T06:22:34.814Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12036,7 +12729,7 @@
     "max": 4
    },
    "prize": 14060000,
-   "registrations": 454,
+   "registrations": 467,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -12063,7 +12756,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": [
     {
      "at": "2026-12-27T05:45:58.528Z",
@@ -12115,7 +12808,7 @@
     "max": 5
    },
    "prize": null,
-   "registrations": 44,
+   "registrations": 47,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -12167,7 +12860,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12215,7 +12908,7 @@
     "max": 4
    },
    "prize": null,
-   "registrations": 342,
+   "registrations": 345,
    "eligibility": [
     "Engineering Students",
     "Undergraduate",
@@ -12232,7 +12925,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12276,7 +12969,7 @@
     "max": 3
    },
    "prize": 30000,
-   "registrations": 580,
+   "registrations": 591,
    "eligibility": [
     "All"
    ],
@@ -12291,7 +12984,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12335,7 +13028,7 @@
     "max": 3
    },
    "prize": 10000,
-   "registrations": 31,
+   "registrations": 32,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -12356,7 +13049,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12400,7 +13093,7 @@
     "max": 4
    },
    "prize": 1062400,
-   "registrations": 1888,
+   "registrations": 1898,
    "eligibility": [
     "All"
    ],
@@ -12431,7 +13124,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12498,7 +13191,7 @@
     "max": 4
    },
    "prize": 30000,
-   "registrations": 20,
+   "registrations": 30,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -12535,7 +13228,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12621,7 +13314,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12665,7 +13358,7 @@
     "max": 2
    },
    "prize": 22000,
-   "registrations": 20,
+   "registrations": 21,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -12697,7 +13390,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12773,7 +13466,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12817,7 +13510,7 @@
     "max": 2
    },
    "prize": 10500,
-   "registrations": 8,
+   "registrations": 9,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -12844,7 +13537,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -12925,7 +13618,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13011,7 +13704,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13097,7 +13790,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13173,7 +13866,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13238,7 +13931,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13298,7 +13991,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13342,7 +14035,7 @@
     "max": 2
    },
    "prize": 10500,
-   "registrations": 14,
+   "registrations": 16,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -13363,7 +14056,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13428,7 +14121,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13493,7 +14186,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13564,7 +14257,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13645,7 +14338,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13721,7 +14414,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13802,7 +14495,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13846,7 +14539,7 @@
     "max": 2
    },
    "prize": 10500,
-   "registrations": 58,
+   "registrations": 66,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -13878,7 +14571,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13922,7 +14615,7 @@
     "max": 3
    },
    "prize": 10500,
-   "registrations": 44,
+   "registrations": 45,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -13949,7 +14642,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -13993,7 +14686,7 @@
     "max": 3
    },
    "prize": 10500,
-   "registrations": 45,
+   "registrations": 46,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -14020,7 +14713,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14091,7 +14784,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14135,7 +14828,7 @@
     "max": 4
    },
    "prize": 22000,
-   "registrations": 82,
+   "registrations": 84,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -14167,7 +14860,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14211,7 +14904,7 @@
     "max": 3
    },
    "prize": 22000,
-   "registrations": 33,
+   "registrations": 34,
    "eligibility": [
     "Postgraduate",
     "Management"
@@ -14243,7 +14936,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14310,7 +15003,7 @@
     "unstop"
    ],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14354,7 +15047,7 @@
     "max": 4
    },
    "prize": 500000,
-   "registrations": 3,
+   "registrations": 5,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -14390,7 +15083,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14451,7 +15144,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14518,7 +15211,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14562,7 +15255,7 @@
     "max": 1
    },
    "prize": 30000,
-   "registrations": 3083,
+   "registrations": 3125,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -14592,7 +15285,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14636,7 +15329,7 @@
     "max": 5
    },
    "prize": 200000,
-   "registrations": 410,
+   "registrations": 419,
    "eligibility": [
     "Engineering Students",
     "Postgraduate",
@@ -14666,7 +15359,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14710,7 +15403,7 @@
     "max": 1
    },
    "prize": 301750,
-   "registrations": 39,
+   "registrations": 59,
    "eligibility": [
     "All"
    ],
@@ -14731,7 +15424,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": "2026-12-29T07:07:55.280Z",
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   },
   {
@@ -14775,7 +15468,7 @@
     "max": 3
    },
    "prize": 1500000,
-   "registrations": 1685,
+   "registrations": 1755,
    "eligibility": [
     "All"
    ],
@@ -14801,7 +15494,7 @@
    "status": "open",
    "notListedOn": [],
    "firstSeen": null,
-   "lastChecked": "2026-12-30T06:27:51.372Z",
+   "lastChecked": "2026-12-31T06:22:34.814Z",
    "changes": []
   }
  ]
